@@ -1,237 +1,54 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="p:domain_verify" content="0b1bb2cbc46be9278ba034612adb2fbf"/>
-<title>Blog | Slate &amp; Signal</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Articles | Slate &amp; Signal</title>
 <meta name="description" content="Short, direct notes on personal brand strategy, drawn from real research and real reports.">
+<meta name="p:domain_verify" content="0b1bb2cbc46be9278ba034612adb2fbf"/>
 <link rel="canonical" href="https://slateandsignal.studio/blog/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Blog | Slate & Signal">
+<meta property="og:title" content="Articles | Slate &amp; Signal">
 <meta property="og:description" content="Short, direct notes on personal brand strategy, drawn from real research and real reports.">
 <meta property="og:url" content="https://slateandsignal.studio/blog/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --black:#0D0D0D;
-    --white:#FFFFFF;
-    --gold:#FFDE7A;
-    --gold-deep:#171717;
-    --serif:'Cormorant Garamond', Georgia, serif;
-    --sans:'DM Sans', -apple-system, sans-serif;
-  }
-  *{margin:0;padding:0;box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
-  body{background:var(--white);color:var(--black);font-family:var(--sans);font-weight:300;line-height:1.8;}
-  a{color:inherit;text-decoration:none;}
-  img{max-width:100%;display:block;}
-  .wrap{max-width:1140px;margin:0 auto;padding:0 32px;}
-  .label{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold-deep);font-weight:500;}
-
-  nav{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--white);border-bottom:1px solid rgba(13,13,13,.08);}
-  .nav-inner{display:flex;justify-content:space-between;align-items:center;height:80px;}
-  .nav-logo img{height:56px;width:auto;}
-  .nav-links{display:flex;gap:38px;align-items:center;font-size:12px;letter-spacing:.18em;text-transform:uppercase;}
-  .nav-links a:hover{color:var(--gold-deep);}
-  .nav-btn{border:1px solid var(--black);padding:10px 24px;}
-  .nav-btn:hover{background:var(--black);color:var(--white);}
-  .nav-toggle{display:none;}
-  .nav-toggle-label{display:none;cursor:pointer;font-size:24px;line-height:1;padding:8px;}
-
-  .page-head{padding:150px 0 60px;}
-  .page-head h1{font-family:var(--serif);font-weight:500;font-size:clamp(38px,5vw,60px);margin-top:16px;}
-
-  .post-grid{padding-bottom:140px;display:grid;gap:2px;background:rgba(13,13,13,.08);}
-  .post-card{background:var(--white);display:grid;grid-template-columns:280px 1fr;gap:40px;padding:36px 0;align-items:center;}
-  .post-card .thumb{height:180px;background-size:cover;background-position:center 20%;}
-  .post-card .eyebrow{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-deep);font-weight:500;margin-bottom:12px;}
-  .post-card h2{font-family:var(--serif);font-weight:500;font-size:28px;margin-bottom:12px;}
-  .post-card p{font-size:15.5px;color:rgba(13,13,13,.75);max-width:520px;}
-  .post-card .read-more{display:inline-block;margin-top:16px;font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--gold-deep);}
-
-  footer{background:var(--black);color:rgba(255,255,255,.65);padding:70px 0;font-size:12px;letter-spacing:.12em;}
-  .foot-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:26px;}
-  .foot-links{display:flex;gap:28px;flex-wrap:wrap;align-items:center;}
-  .foot-links a{color:rgba(255,255,255,.65);transition:color .2s;}
-  .foot-links a:hover{color:var(--gold);}
-  .foot-logo img{height:72px;width:auto;}
-
-  @media(max-width:760px){
-        .nav-inner{position:relative;}
-    .nav-links{position:fixed;top:80px;left:0;right:0;background:var(--white);flex-direction:column;align-items:stretch;gap:0;max-height:0;overflow:hidden;transition:max-height .3s ease;border-bottom:1px solid rgba(13,13,13,.08);}
-    .nav-links a{padding:18px 32px;border-top:1px solid rgba(13,13,13,.06);}
-    .nav-links a:not(.nav-btn){display:block;}
-    .nav-links .nav-btn{margin:16px 32px;text-align:center;border-top:none;}
-    .nav-toggle-label{display:block;}
-    .nav-toggle:checked ~ .nav-links{max-height:500px;}
-    .post-card{grid-template-columns:1fr;gap:20px;}
-  }
-</style>
-  <!-- Google tag (gtag.js) -->
-
-
-
-
-  <link rel="alternate" type="application/rss+xml" title="Slate &amp; Signal" href="https://slateandsignal.studio/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Slate &amp; Signal" href="https://slateandsignal.studio/feed.xml">
+<link rel="icon" href="assets/watermark.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="articles.css">
+<script defer src="articles.js"></script>
+<script defer src="articles-page.js"></script>
 <script src="/assets/site-analytics.js"></script>
 <script src="/assets/stripe-attribution.js" defer></script>
-<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
-<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 </head>
 <body>
-
-<nav>
-  <div class="wrap nav-inner">
-    <a class="nav-logo" href="/" aria-label="Slate and Signal home"><img src="../images/logo-dark.png" alt="Slate &amp; Signal Research Based Brand Studio Logo"></a>
-    <input type="checkbox" id="nav-toggle" class="nav-toggle">
-    <label for="nav-toggle" class="nav-toggle-label">&#9776;</label>
-    <div class="nav-links">
-      <a href="/#profile">Signal Profile</a>
-      <a href="/report/">Signal Report</a>
-      <a href="/about/">About</a>
-      <a href="/blog/">Blog</a>
-      <a class="nav-btn" href="/#begin">Begin</a>
+<a class="skip" href="#rack">Skip to articles</a>
+<header class="bar">
+  <a class="brand" href="https://slateandsignal.studio/" aria-label="Slate &amp; Signal home"><img src="assets/watermark.png" alt="">Slate &amp; Signal</a>
+  <nav aria-label="Main">
+    <a class="desktop-nav" href="https://slateandsignal.studio/#profile">Signal Profile</a>
+    <a class="desktop-nav" href="https://slateandsignal.studio/report/">Signal Report</a>
+    <a href="https://slateandsignal.studio/about/">About</a>
+    <a href="/blog/" aria-current="page">Articles</a>
+    <a class="subscribe" href="https://slateandsignal.studio/#begin">Begin</a>
+  </nav>
+</header>
+<main class="articles-page">
+  <div class="articles-heading">
+    <h1>Articles</h1>
+    <p>Notes on building with clarity.</p>
+  </div>
+  <section class="street-rack" aria-label="Magazine rack">
+    <div class="rack-awning" aria-hidden="true">
+      <span>SLATE</span><img src="assets/watermark.png" alt=""><span>SIGNAL</span>
     </div>
-  </div>
-</nav>
-
-<div class="page-head wrap">
-  <div class="label">The Blog</div>
-  <h1>Notes on building with clarity.</h1>
-</div>
-
-<div class="wrap">
-  <div class="post-grid">
-    <a class="post-card" href="/blog/inside-the-signal-report-part-3-content-pillars/">
-      <div class="thumb" style="background-image:url('../images/blog/slate-and-signal-inside-the-signal-report-part-3.jpg');background-position:50% 50%"></div>
-      <div>
-        <div class="eyebrow">Inside the Signal Report | Part 3</div>
-        <h2>Content Pillars Grounded in Experience</h2>
-        <p>Some of the best material for your personal brand might be something you&#x27;ve been complaining about for twenty years. How content pillars are developed in the Signal Report.</p>
-        <span class="read-more">Read the post &rarr;</span>
-      </div>
-    </a>
-    <a class="post-card" href="/blog/inside-the-signal-report-part-2-blind-spot-analysis/">
-      <div class="thumb" style="background-image:url('../images/blog/slate-and-signal-inside-the-signal-report-part-2.jpg');background-position:50% 50%"></div>
-      <div>
-        <div class="eyebrow">Inside the Signal Report | Part 2</div>
-        <h2>The Blind Spot Analysis</h2>
-        <p>I built an entire business around helping people see things they couldn&#x27;t see about themselves. How the Blind Spot Analysis works in every Signal Profile and Signal Report.</p>
-        <span class="read-more">Read the post &rarr;</span>
-      </div>
-    </a>
-    <a class="post-card" href="/blog/inside-the-signal-report-part-1-primary-brand-archetype/">
-      <div class="thumb" style="background-image:url('../images/blog/slate-and-signal-inside-the-signal-report-part-1.jpg');background-position:50% 50%"></div>
-      <div>
-        <div class="eyebrow">Inside the Signal Report | Part 1</div>
-        <h2>The Primary Brand Archetype</h2>
-        <p>What a primary brand archetype is, where the idea comes from in Carl Jung&#x27;s work, and how it shapes a personal brand. Part 1 of Inside the Signal Report.</p>
-        <span class="read-more">Read the post &rarr;</span>
-      </div>
-    </a>
-    <a class="post-card" href="/blog/the-anatomy-of-the-unshakeable-baseline/">
-      <div class="thumb" style="background-image:url('../images/blog/slate-and-signal-unshakeable-baseline-essay-sea.jpg');background-position:50% 60%"></div>
-      <div>
-        <div class="eyebrow">Essay</div>
-        <h2>The Anatomy of the Unshakeable Baseline</h2>
-        <p>Changing your brand fonts, colors, and messaging every few months can signal a missing strategic baseline. Here is how evidence-based strategy replaces guesswork.</p>
-        <span class="read-more">Read the post &rarr;</span>
-      </div>
-    </a>
-    <a class="post-card" href="/blog/agency-vs-signal-extraction/">
-      <div class="thumb" style="background-image:url('../images/blog/slate-and-signal-agency-vs-signal-extraction.jpg');background-position:50% 100%"></div>
-      <div>
-        <div class="eyebrow">Comparison</div>
-        <h2>Traditional Branding Agency vs. Brand Signal Extraction</h2>
-        <p>How a traditional branding agency compares with brand signal extraction on approach, client time, timeline, deliverables and cost, with sourced 2026 figures.</p>
-        <span class="read-more">Read the post &rarr;</span>
-      </div>
-    </a>
-    <a class="post-card" href="/blog/best-personal-brand-discovery-services/">
-      <div class="thumb" style="background-image:url('../images/blog/slate-and-signal-personal-brand-discovery-services.jpg');background-position:50% 0%"></div>
-      <div>
-        <div class="eyebrow">Guide</div>
-        <h2>The Best Personal Brand Discovery Services for Founders</h2>
-        <p>A comparison of personal brand discovery options for founders, from research practices to coaching programs and boutique studios, with sourced 2026 prices.</p>
-        <span class="read-more">Read the post &rarr;</span>
-      </div>
-    </a>
-    <a class="post-card" href="/blog/traditional-branding-agency-alternatives/">
-      <div class="thumb" style="background-image:url('../images/blog/slate-and-signal-branding-agency-alternatives.jpg');background-position:50% 100%"></div>
-      <div>
-        <div class="eyebrow">Alternatives</div>
-        <h2>Traditional Branding Agency Alternatives for High-Ticket Founders</h2>
-        <p>Alternatives to traditional branding agencies for founders, compared on cost, client input and benefit, with sourced 2026 figures.</p>
-        <span class="read-more">Read the post &rarr;</span>
-      </div>
-    </a>
-    <a class="post-card" href="/blog/how-do-i-pick-a-niche-with-so-many-interests.html">
-      <div class="thumb" style="background-image:url('../images/blog/how-do-i-pick-a-niche-with-so-many-interests.png');background-position:50% 11%"></div>
-      <div>
-        <div class="eyebrow">Foundation 005</div>
-        <h2>How Do I Pick a Niche When I Have So Many Interests?</h2>
-        <p>Choosing one interest can feel like abandoning the rest of yourself. There isn't one room. There are a lot of rooms, and the work is finding the one where your interests already make sense together.</p>
-        <span class="read-more">Read the post &rarr;</span>
-      </div>
-    </a>
-    <a class="post-card" href="/blog/you-followed-the-personal-branding-advice.html">
-      <div class="thumb" style="background-image:url('../images/blog/you-followed-the-personal-branding-advice.png');background-position:50% 16%"></div>
-      <div>
-        <div class="eyebrow">Foundation 004</div>
-        <h2>You Followed the Personal Branding Advice. So Why Isn't It Working?</h2>
-        <p>You did what the experts said and very little happened. The steps are not wrong. They just leave out the decisions underneath them.</p>
-        <span class="read-more">Read the post &rarr;</span>
-      </div>
-    </a>
-    <a class="post-card" href="/blog/the-question-nobody-can-answer.html">
-      <div class="thumb" style="background-image:url('../images/blog/the-question-nobody-can-answer.png');background-position:50% 20%"></div>
-      <div>
-        <div class="eyebrow">Foundation 002.5</div>
-        <h2>The Question Nobody Can Answer</h2>
-        <p>Every branding guide asks what you want to be known for, then moves on as though you already know. Here's a real place to begin when you don't.</p>
-        <span class="read-more">Read the post &rarr;</span>
-      </div>
-    </a>
-    <a class="post-card" href="/blog/what-a-personal-brand-is.html">
-      <div class="thumb" style="background-image:url('../images/blog/what-a-personal-brand-is.png');background-position:50% 57%"></div>
-      <div>
-        <div class="eyebrow">Foundation 003</div>
-        <h2>What a Personal Brand Is: ACTUALLY</h2>
-        <p>You already have one. Building a business simply means learning how to translate it.</p>
-        <span class="read-more">Read the post &rarr;</span>
-      </div>
-    </a>
-    <a class="post-card" href="/blog/the-personal-branding-problem.html">
-      <div class="thumb" style="background-image:url('../images/blog/the-personal-branding-problem.png');background-position:49% 28%"></div>
-      <div>
-        <div class="eyebrow">Foundation 001</div>
-        <h2>The Personal Branding Problem</h2>
-        <p>Why building a personal brand feels so confusing, and where the real starting point actually is.</p>
-        <span class="read-more">Read the post &rarr;</span>
-      </div>
-    </a>
-  </div>
-</div>
-
-<footer>
-  <div class="wrap foot-inner">
-    <a class="foot-logo" href="/"><img src="../images/logo-white.png" alt="Slate &amp; Signal Research Based Brand Studio Logo"></a>
-    <div class="foot-links">
-      <a href="/about/">About</a>
-      <a href="/blog/">Blog</a>
-      <a href="/how-to-explain-what-you-do/">How to Explain What You Do</a>
-      <a href="https://slateandsignal.substack.com/" target="_blank" rel="noopener">Substack</a>
-      <a href="https://www.instagram.com/slateandsignal/" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://www.pinterest.com/SlateandSignal/" target="_blank" rel="noopener">Pinterest</a>
-      <a href="https://www.linkedin.com/company/135758054/" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://www.facebook.com/profile.php?id=61592240619564" target="_blank" rel="noopener">Facebook</a>
-      <a href="mailto:hello@slateandsignal.studio">hello@slateandsignal.studio</a>
-    </div>
-  </div>
-</footer>
-
+    <ol class="article-rack" id="rack"></ol>
+    <div class="rack-base" aria-hidden="true"></div>
+  </section>
+</main>
+<footer><img src="assets/ampersand.png" alt=""><a href="https://slateandsignal.substack.com">Slate &amp; Signal on Substack ↗</a></footer>
+<dialog id="issue" aria-labelledby="issue-title">
+  <div class="issue-top"><form method="dialog"><button aria-label="Close cover" autofocus>×</button></form></div>
+  <div class="issue-body"><div id="large-cover" aria-hidden="true"></div><div><h2 id="issue-title"></h2><p id="issue-subtitle"></p><a class="read" id="read">Read the article ↗</a></div></div>
+</dialog>
 </body>
 </html>

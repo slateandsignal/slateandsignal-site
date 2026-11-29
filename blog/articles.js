@@ -1,0 +1,74 @@
+window.ARTICLES = [
+  {
+    "title": "Content Pillars Grounded in Experience",
+    "subtitle": "Some of the best material for your personal brand might be something you've been complaining about for twenty years. How content pillars are developed in the Signal Report.",
+    "url": "https://slateandsignal.studio/blog/inside-the-signal-report-part-3-content-pillars/",
+    "image": "../images/blog/slate-and-signal-inside-the-signal-report-part-3.jpg"
+  },
+  {
+    "title": "The Blind Spot Analysis",
+    "subtitle": "I built an entire business around helping people see things they couldn't see about themselves. How the Blind Spot Analysis works in every Signal Profile and Signal Report.",
+    "url": "https://slateandsignal.studio/blog/inside-the-signal-report-part-2-blind-spot-analysis/",
+    "image": "../images/blog/slate-and-signal-inside-the-signal-report-part-2.jpg"
+  },
+  {
+    "title": "The Primary Brand Archetype",
+    "subtitle": "What a primary brand archetype is, where the idea comes from in Carl Jung's work, and how it shapes a personal brand. Part 1 of Inside the Signal Report.",
+    "url": "https://slateandsignal.studio/blog/inside-the-signal-report-part-1-primary-brand-archetype/",
+    "image": "../images/blog/slate-and-signal-inside-the-signal-report-part-1.jpg"
+  },
+  {
+    "title": "The Anatomy of the Unshakeable Baseline",
+    "subtitle": "Changing your brand fonts, colors, and messaging every few months can signal a missing strategic baseline. Here is how evidence-based strategy replaces guesswork.",
+    "url": "https://slateandsignal.studio/blog/the-anatomy-of-the-unshakeable-baseline/",
+    "image": "../images/blog/slate-and-signal-unshakeable-baseline-essay-sea.jpg"
+  },
+  {
+    "title": "Traditional Branding Agency vs. Brand Signal Extraction",
+    "subtitle": "How a traditional branding agency compares with brand signal extraction on approach, client time, timeline, deliverables and cost, with sourced 2026 figures.",
+    "url": "https://slateandsignal.studio/blog/agency-vs-signal-extraction/",
+    "image": "../images/blog/slate-and-signal-agency-vs-signal-extraction.jpg"
+  },
+  {
+    "title": "The Best Personal Brand Discovery Services for Founders",
+    "subtitle": "A comparison of personal brand discovery options for founders, from research practices to coaching programs and boutique studios, with sourced 2026 prices.",
+    "url": "https://slateandsignal.studio/blog/best-personal-brand-discovery-services/",
+    "image": "../images/blog/slate-and-signal-personal-brand-discovery-services.jpg"
+  },
+  {
+    "title": "Traditional Branding Agency Alternatives for High-Ticket Founders",
+    "subtitle": "Alternatives to traditional branding agencies for founders, compared on cost, client input and benefit, with sourced 2026 figures.",
+    "url": "https://slateandsignal.studio/blog/traditional-branding-agency-alternatives/",
+    "image": "../images/blog/slate-and-signal-branding-agency-alternatives.jpg"
+  },
+  {
+    "title": "How Do I Pick a Niche When I Have So Many Interests?",
+    "subtitle": "Choosing one interest can feel like abandoning the rest of yourself. There isn't one room. There are a lot of rooms, and the work is finding the one where your interests already make sense together.",
+    "url": "https://slateandsignal.studio/blog/how-do-i-pick-a-niche-with-so-many-interests.html",
+    "image": "../images/blog/how-do-i-pick-a-niche-with-so-many-interests.png"
+  },
+  {
+    "title": "You Followed the Personal Branding Advice. So Why Isn't It Working?",
+    "subtitle": "You did what the experts said and very little happened. The steps are not wrong. They just leave out the decisions underneath them.",
+    "url": "https://slateandsignal.studio/blog/you-followed-the-personal-branding-advice.html",
+    "image": "../images/blog/you-followed-the-personal-branding-advice.png"
+  },
+  {
+    "title": "The Question Nobody Can Answer",
+    "subtitle": "Every branding guide asks what you want to be known for, then moves on as though you already know. Here's a real place to begin when you don't.",
+    "url": "https://slateandsignal.studio/blog/the-question-nobody-can-answer.html",
+    "image": "../images/blog/the-question-nobody-can-answer.png"
+  },
+  {
+    "title": "What a Personal Brand Is: ACTUALLY",
+    "subtitle": "You already have one. Building a business simply means learning how to translate it.",
+    "url": "https://slateandsignal.studio/blog/what-a-personal-brand-is.html",
+    "image": "../images/blog/what-a-personal-brand-is.png"
+  },
+  {
+    "title": "The Personal Branding Problem",
+    "subtitle": "Why building a personal brand feels so confusing, and where the real starting point actually is.",
+    "url": "https://slateandsignal.studio/blog/the-personal-branding-problem.html",
+    "image": "../images/blog/the-personal-branding-problem.png"
+  }
+];

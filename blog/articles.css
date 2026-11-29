@@ -1,0 +1,94 @@
+:root { --paper: #f8f7f3; }
+.bar nav a[aria-current="page"] { border-bottom: 1px solid var(--yellow); }
+.articles-page { max-width: 1260px; padding-inline: clamp(.65rem, 4vw, 3.25rem); }
+.articles-heading { text-align: center; margin: 1.7rem 0 1.8rem; }
+.articles-heading p { font: 1.2rem var(--serif); color: #504b45; margin: .55rem 0 0; }
+.street-rack {
+  max-width: 790px;
+  margin: 0 auto 3.5rem;
+  container-type: inline-size;
+  background: #171616;
+  box-shadow: 0 14px 28px #1a191a2c;
+  border: 1px solid #221f1c;
+}
+.rack-awning {
+  position: relative;
+  display: flex;
+  gap: 1.2cqw;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font: 7.5cqw var(--serif);
+  letter-spacing: .095em;
+  min-height: 14cqw;
+  text-shadow: 0 2px 4px #090909;
+  background: linear-gradient(105deg,#181819,#0e0e10 20%,#242426 31%,#101012 49%,#262627 75%,#111112);
+  border-top: 3px solid #4d4942;
+  border-bottom: 4px double #7d6f56;
+}
+.rack-awning img { width: 11cqw; mix-blend-mode: screen; }
+.article-rack {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  list-style: none;
+  margin: 0;
+  padding: .8cqw 3.5cqw 0;
+  border-inline: clamp(6px, 1.5vw, 18px) ridge #37332d;
+  background:
+    radial-gradient(ellipse at 18% 6%,#ac825337,transparent 42%),
+    radial-gradient(ellipse at 82% 18%,#87613828,transparent 35%),
+    repeating-linear-gradient(90deg, #ffffff04 0 1px, transparent 1px 5px),
+    linear-gradient(90deg,#101010,#292622 12%,#161616 47%,#26221e 87%,#0f0e0d);
+
+}
+.magazine-slot {
+  padding: 2.3cqw 1.35cqw 1px;
+  border-bottom: clamp(4px, .95cqw, 8px) solid transparent;
+  border-image: linear-gradient(#e6d5b5, #77706a 32%, #191617 56%, #817b72 77%, #1c1917) 1;
+}
+.magazine {
+  display: block;
+  container-type: inline-size;
+  aspect-ratio: 4/5;
+  text-decoration: none;
+  transform: perspective(650px) rotateX(-4deg) rotate(-.65deg);
+  transform-origin: center bottom;
+  transition: transform 180ms ease;
+  box-shadow: 4px 2px 8px #000b;
+}
+.magazine-slot:nth-child(even) .magazine { transform: perspective(650px) rotateX(-4deg) rotate(.65deg); }
+.magazine-slot .magazine:hover, .magazine-slot .magazine:focus-visible { transform: translateY(-3%); }
+.magazine .cover, #large-cover .cover { background: #303030; }
+.magazine .cover-title, #large-cover .cover-title { margin-bottom: 7%; }
+.rack-base {
+  height: 7cqw;
+  background: linear-gradient(#a29b91 0%,#303031 3%,#070708 9%,#1e1f20 20%,#111112 28%,#252627 89%,#74706b 92%,#141416 95%);
+  border-inline: clamp(6px, 1.5vw, 18px) ridge #37332d;
+}
+@media (max-width: 640px) {
+  .desktop-nav { display: none; }
+  .articles-heading { margin: 1.35rem 0 1.2rem; }
+  .article-rack { grid-template-columns: repeat(2,minmax(0,1fr)); padding-inline: 3cqw; }
+  .magazine-slot { padding: 4cqw 2.5cqw 1px; }
+  .rack-awning { min-height: 18cqw; }
+  .rack-base { height: 10cqw; }
+}
+@media (prefers-reduced-motion: reduce) { .magazine { transition: none; } }
+
+.masthead-badge {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: 0 0 13cqw;
+  height: 11cqw;
+  background: #ceccc9;
+  clip-path: polygon(19% 4%, 100% 4%, 81% 96%, 0 96%);
+  isolation: isolate;
+}
+.masthead-badge .cover-mark {
+  position: absolute;
+  width: 132%;
+  height: 145%;
+  mix-blend-mode: multiply;
+  filter: saturate(1.3) brightness(.74) contrast(2.15);
+}
