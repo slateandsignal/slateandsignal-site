@@ -13,3 +13,139 @@ Sitemap: https://slateandsignal.studio/sitemap.xml
 
 # Signal Report lookup page, passcode only, never indexed.
 Disallow: /my-report/
+
+# AI answer engines and search crawlers, named individually.
+# Same private paths stay closed to every crawler.
+
+User-agent: GPTBot
+Allow: /
+Disallow: /p/
+Disallow: /r/
+Disallow: /cc/
+Disallow: /my-report/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /p/
+Disallow: /r/
+Disallow: /cc/
+Disallow: /my-report/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /p/
+Disallow: /r/
+Disallow: /cc/
+Disallow: /my-report/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /p/
+Disallow: /r/
+Disallow: /cc/
+Disallow: /my-report/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /p/
+Disallow: /r/
+Disallow: /cc/
+Disallow: /my-report/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /p/
+Disallow: /r/
+Disallow: /cc/
+Disallow: /my-report/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /p/
+Disallow: /r/
+Disallow: /cc/
+Disallow: /my-report/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /p/
+Disallow: /r/
+Disallow: /cc/
+Disallow: /my-report/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /p/
+Disallow: /r/
+Disallow: /cc/
+Disallow: /my-report/
+
+User-agent: Applebot
+Allow: /
+Disallow: /p/
+Disallow: /r/
+Disallow: /cc/
+Disallow: /my-report/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /p/
+Disallow: /r/
+Disallow: /cc/
+Disallow: /my-report/
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /p/
+Disallow: /r/
+Disallow: /cc/
+Disallow: /my-report/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /p/
+Disallow: /r/
+Disallow: /cc/
+Disallow: /my-report/
+
+User-agent: CCBot
+Allow: /
+Disallow: /p/
+Disallow: /r/
+Disallow: /cc/
+Disallow: /my-report/
+
+User-agent: meta-externalagent
+Allow: /
+Disallow: /p/
+Disallow: /r/
+Disallow: /cc/
+Disallow: /my-report/
+
+User-agent: Bytespider
+Allow: /
+Disallow: /p/
+Disallow: /r/
+Disallow: /cc/
+Disallow: /my-report/
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /p/
+Disallow: /r/
+Disallow: /cc/
+Disallow: /my-report/
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /p/
+Disallow: /r/
+Disallow: /cc/
+Disallow: /my-report/
+
+User-agent: MistralAI-User
+Allow: /
+Disallow: /p/
+Disallow: /r/
+Disallow: /cc/
+Disallow: /my-report/
