@@ -3,7 +3,7 @@ window.ARTICLES = [
     "title": "What I See in Other People",
     "subtitle": "And why I find this work so personally rewarding.",
     "url": "https://slateandsignal.studio/blog/what-i-see-in-other-people/",
-    "image": "../images/blog/slate-and-signal-what-i-see-in-other-people-cover.jpg"
+    "image": "../images/blog/slate-and-signal-what-i-see-in-other-people-moodboard-cover.jpg"
   },
   {
     "title": "A Peek Behind the Ampersand",
