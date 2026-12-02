@@ -25,7 +25,7 @@
   </url>
   <url>
     <loc>https://slateandsignal.studio/blog/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -94,5 +94,9 @@
       <image:loc>https://slateandsignal.studio/images/how-to-explain-what-you-do-og.jpg</image:loc>
       <image:title>How to Explain What You Do</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://slateandsignal.studio/blog/a-peek-behind-the-ampersand/</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
 </urlset>

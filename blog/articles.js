@@ -1,5 +1,11 @@
 window.ARTICLES = [
   {
+    "title": "A Peek Behind the Ampersand",
+    "subtitle": "An overdue introduction to the woman behind Slate & Signal.",
+    "url": "https://slateandsignal.studio/blog/a-peek-behind-the-ampersand/",
+    "image": "../images/blog/slate-and-signal-a-peek-behind-the-ampersand-cover.jpg"
+  },
+  {
     "title": "Content Pillars Grounded in Experience",
     "subtitle": "Some of the best material for your personal brand might be something you've been complaining about for twenty years. How content pillars are developed in the Signal Report.",
     "url": "https://slateandsignal.studio/blog/inside-the-signal-report-part-3-content-pillars/",
