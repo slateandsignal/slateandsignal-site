@@ -1,5 +1,11 @@
 window.ARTICLES = [
   {
+    "title": "The Personal Branding Problem",
+    "subtitle": "When did building a personal brand become so unnecessarily complicated?",
+    "url": "https://slateandsignal.studio/blog/the-personal-branding-problem.html",
+    "image": "../images/blog/slate-and-signal-apparently-weve-been-doing-everything-wrong.jpg"
+  },
+  {
     "title": "What I See in Other People",
     "subtitle": "And why I find this work so personally rewarding.",
     "url": "https://slateandsignal.studio/blog/what-i-see-in-other-people/",
@@ -76,11 +82,5 @@ window.ARTICLES = [
     "subtitle": "You already have one. Building a business simply means learning how to translate it.",
     "url": "https://slateandsignal.studio/blog/what-a-personal-brand-is.html",
     "image": "../images/blog/what-a-personal-brand-is.png"
-  },
-  {
-    "title": "The Personal Branding Problem",
-    "subtitle": "Why building a personal brand feels so confusing, and where the real starting point actually is.",
-    "url": "https://slateandsignal.studio/blog/the-personal-branding-problem.html",
-    "image": "../images/blog/the-personal-branding-problem.png"
   }
 ];
