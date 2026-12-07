@@ -3,7 +3,7 @@ window.ARTICLES = [
     "title": "Where Am I Supposed to Find $30,000?",
     "subtitle": "One of the more personal reasons I built Slate & Signal.",
     "url": "https://slateandsignal.studio/blog/where-am-i-supposed-to-find-30000/",
-    "image": "../images/blog/slate-and-signal-where-am-i-supposed-to-find-30000-cover.jpg"
+    "image": "../images/blog/slate-and-signal-where-am-i-supposed-to-find-30000-portrait-cover.jpg"
   },
   {
     "title": "The Personal Branding Problem",
