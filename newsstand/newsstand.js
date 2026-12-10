@@ -149,6 +149,8 @@ const display = [
   { shelf: 'radio', x: 53, y: 92.2, width: 12.5, height: 9.1, type: 'radio' },
   { shelf: 'radio', x: 70.2, y: 92.2, width: 18.1, height: 9.6, type: 'podcast-sign' },
   { shelf: 'postcards', x: 79.9, y: 47.5, width: 10, height: 32, type: 'rack' },
+  { shelf: 'postcards', item: 9, x: 81.4, y: 67.3, width: 5.6, height: 9.9, type: 'rackcard' },
+  { shelf: 'postcards', item: 1, x: 79.3, y: 78.4, width: 9.6, height: 8.2, type: 'rackcard' },
   { shelf: 'services', x: 58, y: 8, width: 51, height: 14, type: 'awning' },
   { shelf: 'services', x: 90, y: 75.1, width: 12.2, height: 23.3, type: 'sign' }
 ];
