@@ -475,6 +475,23 @@
   h1{margin-top:30px;}
   h1 .h1-main{display:block;}
   h1 .h1-sub{display:block;font-size:clamp(22px,2.3vw,30px);font-weight:400;line-height:1.3;margin-top:16px;}
+  #content-style .cs-free{display:inline-block;background:#FFDE7A;color:#0D0D0D;padding:7px 14px 6px;font-weight:600;}
+  #content-style p.cs-reveal{font-family:var(--serif);font-style:italic;font-size:1.6em;line-height:1.2;margin:18px 0;}
+  #content-style p.cs-sign{font-family:var(--serif);font-style:italic;font-size:1.15em;line-height:1.4;margin-top:22px;}
+  #content-style .cs-sign span{font-size:1.5em;}
+  /* RC Bespoke: a separate consultancy, shown in its own colors after the Slate & Signal sections */
+  .consulting{padding:20px 0 110px;}
+  .consulting-wrap{display:flex;justify-content:flex-end;}
+  .rc-card{width:100%;max-width:470px;background:#faf8f5;border:1px solid #e5ddd8;font-family:Georgia,serif;color:#352e30;text-align:left;box-shadow:0 18px 40px rgba(53,46,48,.08);}
+  .rc-photo{display:block;width:100%;height:210px;object-fit:cover;}
+  .rc-body{padding:30px 34px 36px;position:relative;}
+  .rc-mark{position:absolute;top:-34px;right:28px;width:64px;height:auto;background:#faf8f5;border-radius:50%;padding:9px;border:1px solid #e5ddd8;}
+  .rc-label{font-family:Georgia,serif;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#862D50;}
+  .rc-card h2{font-family:Georgia,serif;font-weight:400;font-size:34px;line-height:1.15;margin:10px 0 14px;color:#352e30;}
+  .rc-card p{font-family:Georgia,serif;font-size:16px;line-height:1.65;color:#4a4144;margin:0 0 12px;}
+  .rc-btn{display:inline-block;margin-top:14px;padding:13px 22px;border:1px solid #862D50;color:#862D50;font-family:Georgia,serif;font-size:15px;text-decoration:none;background:#fff;transition:background .2s,color .2s;}
+  .rc-btn:hover,.rc-btn:focus-visible{background:#862D50;color:#fff;}
+  @media(max-width:700px){.consulting{padding:10px 0 80px;}.rc-card{max-width:none;}.rc-body{padding:26px 24px 30px;}}
   .hero-sign{margin-top:42px;}
   .hero-sign img{width:190px;height:auto;}
   .hero-sign .label{display:block;margin-top:10px;}
@@ -498,11 +515,6 @@
   .blog-stand{padding:150px 0;}
   .blog-stand .split-photo img{aspect-ratio:3/2;object-fit:cover;width:100%;}
   .blog-stand p{margin-top:28px;font-size:16.5px;color:rgba(13,13,13,.8);}
-  .consulting{background:var(--black);color:var(--white);padding:140px 0;text-align:center;}
-  .consulting-inner{max-width:720px;}
-  .consulting .label{color:var(--gold);}
-  .consulting p{margin-top:26px;font-size:16.5px;color:rgba(255,255,255,.82);}
-  .consulting .btn{margin-top:44px;}
   .signup{padding:40px 0 150px;}
   .signup-inner h2{max-width:none;}
   @media(max-width:700px){.proof-grid{grid-template-columns:1fr;gap:48px;}}
@@ -537,7 +549,6 @@
   @media(prefers-reduced-motion:reduce){.mag-btn{animation:none;}}
 </style>
   <!-- Google tag (gtag.js) -->
-
 
 
 
@@ -685,29 +696,22 @@
 <section class="split" id="content-style">
   <div class="wrap split-grid">
     <div>
-      <div class="label">With My Compliments</div>
-      <h2>Do you know your content style?</h2>
-      <p>Understanding how you naturally communicate can make creating content for your brand considerably easier.</p>
-      <p>I&rsquo;ve developed a complimentary analysis to help you discover yours.</p>
-      <a class="btn btn-line split-btn" href="/content-style/">Discover your content style</a>
+      <div class="label cs-free">Free</div>
+      <h2>The best-kept secret at Slate &amp; Signal.</h2>
+      <p>If you create content for a living, or intend to, you may have just stumbled upon one of your most useful discoveries.</p>
+      <p class="cs-reveal">Your natural content style.</p>
+      <p>I suspect you&rsquo;ll wonder why nobody told you about this sooner.</p>
+      <p class="cs-sign">With my compliments,<br><span>Raquel</span></p>
+      <a class="btn btn-line split-btn" href="/content-style/">Discover yours &rarr;</a>
     </div>
     <div class="split-photo"><img decoding="async" src="/images/content-style-result-fan.jpg" alt="A sample Content Style result, a fan of the result pages" width="1400" height="1400" loading="lazy"></div>
   </div>
 </section>
 
-<section class="consulting" id="consulting">
-  <div class="wrap consulting-inner">
-    <div class="label">Private Consulting</div>
-    <h2>RC Bespoke</h2>
-    <p>For founders and businesses whose branding requirements call for a more personal engagement, I offer private brand consulting and design through RC Bespoke.</p>
-    <p>Each commission is developed individually, with the scope of the work determined by the needs of the business.</p>
-    <a class="btn btn-gold" href="mailto:hello@slateandsignal.studio?subject=Private%20commission%20inquiry">Inquire about a private commission</a>
-  </div>
-</section>
 
 <section class="blog-stand" id="blog">
   <div class="wrap split-grid">
-    <div class="split-photo"><img decoding="async" src="/images/newsstand.jpg" alt="A black awning with a gold ampersand shelters a Manhattan newsstand, with folded papers, magazines, postcards and a small radio." width="1400" height="933" loading="lazy"></div>
+    <div class="split-photo"><img decoding="async" src="/images/newsstand-stocked.jpg" alt="The Slate &amp; Signal Manhattan newsstand stocked with magazines, newspapers, portfolios and postcards of Raquel Covey's articles and Notes" width="1274" height="849" loading="lazy"></div>
     <div>
       <h2>The Blog</h2>
       <p>My ongoing fascination with brands, human nature and the extraordinary things people make a living doing.</p>
@@ -771,6 +775,22 @@
   </div>
 </section>
 
+<section class="consulting" id="consulting" aria-labelledby="consulting-title">
+  <div class="wrap consulting-wrap">
+    <div class="rc-card">
+      <img class="rc-photo" src="/images/rc-bespoke-archway.jpg" alt="A sunlit stone archway opening onto olive trees and hills" width="918" height="516" loading="lazy" decoding="async">
+      <div class="rc-body">
+        <img class="rc-mark" src="/images/rc-bespoke-monogram.svg" alt="RC Bespoke monogram" width="1019" height="978" loading="lazy" decoding="async">
+        <div class="rc-label">Private Consulting</div>
+        <h2 id="consulting-title">RC Bespoke</h2>
+        <p>For founders and businesses whose branding requirements call for a more personal engagement, I offer private brand consulting and design through RC Bespoke.</p>
+        <p>Each commission is developed individually, with the scope of the work determined by the needs of the business.</p>
+        <a class="rc-btn" href="mailto:hello@slateandsignal.studio?subject=Private%20consulting%20inquiry">Inquire about private consulting</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <footer>
   <div class="wrap foot-close">
     <p class="foot-get">Get Branded.</p>
@@ -793,7 +813,6 @@
   </div>
 </footer>
 
-
 <a class="mag-btn" href="/newsstand/" aria-label="The Slate &amp; Signal Magazine: visit the newsstand">
   <span class="mag-cover">
     <img decoding="async" class="mag-logo" src="images/logo-dark.png" alt="" width="1300" height="600">
@@ -804,7 +823,7 @@
 
 <dialog class="exit-note" id="exit-note" aria-labelledby="exit-note-title">
   <button type="button" class="exit-note-close" aria-label="Close">&times;</button>
-  <img decoding="async" src="/images/newsstand.jpg" alt="" width="1400" height="933" loading="lazy">
+  <img decoding="async" src="/images/newsstand-stocked.jpg" alt="" width="1274" height="849" loading="lazy">
   <div class="exit-note-body">
     <h2 id="exit-note-title">Before you go, you have to see this!</h2>
     <a class="btn btn-dark" href="/newsstand/">Visit the newsstand</a>
