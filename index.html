@@ -274,6 +274,71 @@
   .which-row p{font-family:var(--serif);font-size:25px;line-height:1.4;}
   .which-row .go{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;border-left:3px solid var(--gold);padding-left:16px;}
   @media(max-width:920px){.which-row{grid-template-columns:1fr;gap:16px;}}
+  /* Homepage revision 2026-12-10 */
+  .hero-masthead{width:min(300px,62%);height:auto;margin-top:26px;}
+  h1{margin-top:30px;}
+  h1 .h1-main{display:block;}
+  h1 .h1-sub{display:block;font-size:clamp(22px,2.3vw,30px);font-weight:400;line-height:1.3;margin-top:16px;}
+  .hero-sign{margin-top:42px;}
+  .hero-sign img{width:190px;height:auto;}
+  .hero-sign .label{display:block;margin-top:10px;}
+  .choose{padding:130px 0 140px;}
+  .choose-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:64px;}
+  .choose-where{font-family:var(--serif);font-style:italic;font-size:23px !important;line-height:1.4 !important;color:var(--black) !important;margin:0 0 6px !important;flex:none !important;}
+  .choose .start-card h3{margin-top:10px;}
+  .choose .start-card p{margin:14px 0 0;flex:none;}
+  .choose-price{font-family:var(--serif);font-size:38px;font-weight:500;margin:22px 0 30px;flex:1;}
+  .method h2{margin-top:0;}
+  .step h3{font-family:var(--serif);font-weight:500;font-size:25px;line-height:1.3;margin:22px 0 14px;}
+  .method-note{margin-top:64px;text-align:center;font-family:var(--serif);font-style:italic;font-size:24px;}
+  .process{padding:130px 0 140px;}
+  .process-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:64px;}
+  .process-frame{position:relative;}
+  .process-frame img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center 60%;background:#f3f0eb;}
+  .process-soon{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--black);color:var(--gold);font-size:12px;letter-spacing:.34em;text-transform:uppercase;font-weight:500;padding:16px 34px;white-space:nowrap;border:1px solid var(--gold);}
+  .process-card h3{font-family:var(--serif);font-weight:500;font-size:28px;margin-top:26px;}
+  .split-btn{margin-top:40px;}
+  .split .split-photo img,.blog-stand .split-photo img{height:auto;aspect-ratio:1/1;}
+  .blog-stand{padding:150px 0;}
+  .blog-stand .split-photo img{aspect-ratio:3/2;object-fit:cover;width:100%;}
+  .blog-stand p{margin-top:28px;font-size:16.5px;color:rgba(13,13,13,.8);}
+  .consulting{background:var(--black);color:var(--white);padding:140px 0;text-align:center;}
+  .consulting-inner{max-width:720px;}
+  .consulting .label{color:var(--gold);}
+  .consulting p{margin-top:26px;font-size:16.5px;color:rgba(255,255,255,.82);}
+  .consulting .btn{margin-top:44px;}
+  .signup{padding:40px 0 150px;}
+  .signup-inner h2{max-width:none;}
+  @media(max-width:700px){.proof-grid{grid-template-columns:1fr;gap:48px;}}
+  .foot-close{text-align:center;padding-bottom:56px;margin-bottom:56px;border-bottom:1px solid rgba(255,255,255,.12);}
+  .foot-get{font-family:var(--serif);font-size:clamp(34px,4vw,48px);color:var(--white);letter-spacing:0;}
+  .foot-brand{display:flex;flex-direction:column;gap:12px;}
+  .foot-tag{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);}
+  @media(max-width:920px){
+    .choose-grid,.process-grid{grid-template-columns:1fr;gap:70px;}
+    .blog-stand .split-grid > .split-photo{order:2;}
+    .hero-masthead{width:220px;}
+  }
+  /* Before you go popup 2026-12-10: laptops and desktops only, once per visitor */
+  .exit-note{margin:auto;border:1px solid var(--black);padding:0;max-width:440px;width:calc(100% - 48px);background:var(--white);color:var(--black);box-shadow:0 24px 60px rgba(13,13,13,.28);}
+  .exit-note::backdrop{background:transparent;}
+  .exit-note img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;}
+  .exit-note-body{padding:30px 34px 36px;text-align:center;}
+  .exit-note h2{margin:0 0 24px;font-size:clamp(28px,3vw,36px);}
+  .exit-note-close{position:absolute;top:10px;right:10px;width:40px;height:40px;border:0;background:var(--white);color:var(--black);font-size:24px;line-height:1;cursor:pointer;}
+  .exit-note-close:focus-visible,.exit-note .btn:focus-visible{outline:2px solid var(--black);outline-offset:3px;}
+  /* Magazine button 2026-12-10: a small magazine in the corner that opens the newsstand */
+  .mag-btn{position:fixed;right:28px;bottom:28px;z-index:60;width:118px;display:block;transform:rotate(-7deg);transform-origin:70% 90%;animation:mag-sway 7s ease-in-out infinite;transition:transform .35s ease;}
+  .mag-btn .mag-cover{display:block;background:#ffffff;border:1px solid #d9d6cf;padding:7px 7px 9px;box-shadow:6px 10px 22px rgba(13,13,13,.28),1px 1px 0 #ffffff,3px 3px 0 #e9e5dc,4px 4px 0 #d9d6cf;}
+  .mag-btn img.mag-logo{display:block;height:auto;width:84%;margin:0 auto 5px;}
+  .mag-btn .mag-photo{display:block;height:auto;width:100%;aspect-ratio:4/5;object-fit:cover;}
+  .mag-btn .mag-line{display:block;margin-top:6px;font-family:var(--serif);font-size:13px;line-height:1.1;text-align:center;color:var(--black);}
+  .mag-btn .mag-line em{display:block;font-family:var(--sans);font-style:normal;font-size:7.5px;letter-spacing:.2em;text-transform:uppercase;margin-top:4px;}
+  .mag-btn:hover,.mag-btn:focus-visible{animation:none;transform:rotate(0deg) translateY(-8px) scale(1.07);}
+  .mag-btn:focus-visible{outline:2px solid var(--black);outline-offset:6px;}
+  @keyframes mag-sway{0%,72%,100%{transform:rotate(-7deg);}78%{transform:rotate(-3deg) translateY(-4px);}84%{transform:rotate(-9deg);}90%{transform:rotate(-6deg);}}
+  @media(max-width:700px){.mag-btn{width:78px;right:14px;bottom:14px;}.mag-btn .mag-cover{padding:5px 5px 6px;}.mag-btn .mag-line{font-size:10px;}.mag-btn .mag-line em{display:none;}}
+  @media(prefers-reduced-motion:reduce){.mag-btn{animation:none;}}
 </style>
   <!-- Google tag (gtag.js) -->
 
@@ -305,136 +370,96 @@
     <div class="nav-links">
       <a href="/profile/">Signal Profile</a>
       <a href="/report/">Signal Report</a>
-      <a href="#list">Subscribe</a>
       <a href="/about/">About</a>
       <a href="/blog/">Blog</a>
-      <a class="nav-btn" href="#begin">Begin</a>
+      <a href="#consulting">Private Consulting</a>
     </div>
   </div>
 </nav>
 
 <header id="top">
   <div class="hero-copy">
-    <div class="label hero-kicker">A Research Based Brand Studio</div>
-    <h1 style="margin-top:22px;">Research Based Brand Strategy and Development</h1>
-    <p class="hero-sub">Slate &amp; Signal builds brands for entrepreneurs and businesses that need a clear identity and a practical foundation for marketing their business.</p>
-    <p class="hero-sub">Every brand begins with research into the people behind it and the market it needs to reach.</p>
+    <div class="label hero-kicker">A Research-Based Brand Studio</div>
+    <img class="hero-masthead" src="images/logo-dark.png" alt="Slate &amp; Signal" width="1300" height="600">
+    <h1><span class="h1-main">Get Branded.</span> <span class="h1-sub">Personal Brand Strategy &amp; Development</span></h1>
+    <p class="hero-sub">Whether you&rsquo;re starting a business or already have one, I&rsquo;ll develop the research and strategy behind your brand.</p>
+    <div class="hero-sign">
+      <img src="images/signature-raquel-covey.png" alt="Raquel Covey" width="600" height="140">
+      <span class="label">Forensic Brand Strategist</span>
+    </div>
   </div>
   <div class="hero-photo" role="img" aria-label="Evidence-Based Brand Strategy and Signal Extraction for Founders"></div>
 </header>
 
-<section class="which" id="which">
+<section class="choose" id="begin">
   <div class="wrap">
-    <h2>Where do we begin?</h2>
-    <div class="which-list">
-      <a class="which-row" href="/profile/">
-        <p>You know you want to create something of your own, but you&rsquo;re not quite sure what it should be or where to begin.</p>
-        <span class="go">Start with the Signal Profile</span>
-      </a>
-      <a class="which-row" href="/report/">
-        <p>You have a vision for your business, but you&rsquo;re struggling to turn it into a distinctive, cohesive brand that speaks to the right people.</p>
-        <span class="go">Start with the Signal Report</span>
-      </a>
-      <a class="which-row" href="/content-style/">
-        <p>You know your brand and what you have to offer, but creating content that genuinely sounds and feels like you is a different matter entirely.</p>
-        <span class="go">Start with your free Content Style</span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<section class="intro">
-  <div class="wrap intro-wrap">
-    <h2>Your personal brand and direction, fully defined.</h2>
-    <p>Our method reduces the time and effort required to define your personal brand. You provide the starting point through a written intake, and we handle the research and bring it together into a complete brand and direction.</p>
-    <p>The Signal Report connects your strengths, experiences, and perspective with research into your niche, market, and monetization opportunities. It gives you a lasting strategic reference point, so decisions about your positioning, visual identity, and offers have a clear foundation.</p>
-    <p>Every Signal Profile and Signal Report is unique to one person, carefully researched step by step, and crafted and curated for them alone.</p>
-    <p>Whether you are starting from the beginning, rebranding, or making an existing brand more cohesive, you receive a complete result you can use as delivered or adapt as your business develops.</p>
-  </div>
-</section>
-
-
-
-<section class="split">
-  <div class="wrap split-grid">
-    <div>
-      <div class="label">Your Style</div>
-      <h2>Clarity comes before posting.</h2>
-      <p>Your content is often someone&rsquo;s first experience of your business. The way you explain an idea, demonstrate your expertise, or share a story helps them understand what you offer and whether you&rsquo;re someone they want to work with. Knowing your content style gives you a place to start: how you communicate naturally and which formats help you express that clearly. Instead of repeatedly borrowing someone else&rsquo;s approach, you can build a recognizable presence in a way you can sustain. If you don&rsquo;t know what your content style is, <a href="/content-style/" style="text-decoration:underline;text-underline-offset:4px;">click here</a> for your free analysis.</p>
-    </div>
-    <div class="split-photo"><img src="images/spot-2.jpg" alt="Evidence-Based Brand Strategy and Signal Extraction for Founders"></div>
-  </div>
-</section>
-<section class="verse">
-  <div class="wrap">
-    <p>&ldquo;There is no greater agony than bearing an untold story inside you.&rdquo;</p>
-    <cite class="label">Maya Angelou, <em>I Know Why the Caged Bird Sings</em></cite>
-  </div>
-</section>
-
-
-<hr class="hairline">
-
-<section class="start" id="profile">
-  <div class="wrap">
-    <div class="start-head">
-      <div class="label">Begin</div>
-      <h2>Where to start</h2>
-    </div>
-    <div class="start-grid">
-      <div class="start-card">
-        <img src="/images/content-style-result-fan.jpg" alt="A sample Content Style result, a fan of the result pages" width="1400" height="1400" loading="lazy">
-        <div class="label">Free</div>
-        <h3>Do you know your content style?</h3>
-        <p>As a welcome to Slate &amp; Signal, we are offering you a free content style analysis. Discover how you naturally communicate, which content formats suit you, and how to use them.</p>
-        <a class="btn btn-line" href="/content-style/">Get your free content style analysis</a>
-      </div>
-      <div class="start-card">
+    <h2>Where are you in the process?</h2>
+    <div class="choose-grid">
+      <div class="start-card" id="profile">
         <img src="/images/signal-profile-stripe.jpg" alt="The Signal Profile, a fan of sample pages" width="1400" height="1400" loading="lazy">
-        <div class="label">The Signal Profile</div>
-        <h3>New to Brand Discovery?</h3>
-        <p>The Signal Profile identifies your strengths, the themes in your story, and possible niche directions. It is individualized, built from your own answers, and gives you a clear starting point for what your brand can be, what you can talk about, and how it can look and sound.</p>
-        <a class="btn btn-line" href="/profile/">Find your brand direction</a>
+        <p class="choose-where">I want to do something, but I have no idea where to start.</p>
+        <h3>The Signal Profile</h3>
+        <p>Discover what you could build a personal brand around.</p>
+        <div class="choose-price">$59</div>
+        <a class="btn btn-line" href="/profile/">Explore the Profile</a>
       </div>
       <div class="start-card" id="report">
         <img src="/images/signal-report-stripe.jpg" alt="The Signal Report, a fan of sample pages" width="1400" height="1400" loading="lazy">
-        <div class="label">The Signal Report</div>
-        <h3>Ready to bring your entire brand together?</h3>
-        <p>The Signal Report delivers your complete personal brand and direction, from positioning, voice, and visual identity to niche and topic direction, market research, and monetization opportunities. Each Report is researched step by step, every price and market figure is checked against its source, and the result is individually crafted and curated for you.</p>
-        <a class="btn btn-gold" href="/report/">Get your complete brand</a>
+        <p class="choose-where">I know where I want to go. I just need a brand.</p>
+        <h3>The Signal Report</h3>
+        <p>A comprehensive personal brand strategy informed by research into you and your market.</p>
+        <div class="choose-price">$497</div>
+        <a class="btn btn-gold" href="/report/">Explore the Report</a>
       </div>
     </div>
   </div>
 </section>
 
-
-<section class="verse">
-  <div class="wrap">
-    <p>&ldquo;Normality is a paved road: it&rsquo;s comfortable to walk, but no flowers grow.&rdquo;</p>
-    <cite class="label">Often attributed to Vincent van Gogh</cite>
-  </div>
-</section>
 <hr class="hairline">
 
 <section class="method" id="after">
   <div class="wrap">
-    <div class="label">How It Works</div>
-    <h2>Three simple steps to your brand dossier.</h2>
+    <h2>Getting branded is simple.</h2>
     <div class="steps">
       <div class="step">
         <div class="step-num">01</div>
-        <h4>Complete your intake questionnaire.</h4>
-        <p>After checkout, you receive a link to a written intake questionnaire. The Signal Profile intake takes about 20 minutes. The Signal Report intake goes deeper, so we can capture your full business vision.</p>
+        <h3>Answer a few questions.</h3>
+        <p>Choose your Profile or Report and complete your questionnaire online.</p>
       </div>
       <div class="step">
         <div class="step-num">02</div>
-        <h4>We research and craft.</h4>
-        <p>We study your answers to isolate your brand archetype, your recurring story themes, and your unique market position. The Signal Report adds live market research on your niche, and every price and market figure is checked against its source.</p>
+        <h3>I&rsquo;ll take it from there.</h3>
+        <p>I conduct the research and develop your individual brand direction or strategy.</p>
       </div>
       <div class="step">
         <div class="step-num">03</div>
-        <h4>Receive your brand dossier.</h4>
-        <p>Your individually crafted and curated dossier is ready online. We email you a private link, and a passcode for the Signal Report, so you can open it now and at any time after.</p>
+        <h3>Receive your Profile or Report.</h3>
+        <p>Your completed document is delivered digitally.</p>
+      </div>
+    </div>
+    <p class="method-note">No appointments or discovery calls required.</p>
+  </div>
+</section>
+
+<hr class="hairline">
+
+<section class="process" id="process">
+  <div class="wrap">
+    <h2>Welcome to my design process.</h2>
+    <div class="process-grid">
+      <div class="process-card">
+        <div class="process-frame">
+          <img src="/images/signal-profile-stripe.jpg" alt="The Signal Profile, a fan of sample pages" width="1400" height="1400" loading="lazy">
+          <span class="process-soon">Coming Soon</span>
+        </div>
+        <h3>Inside the Signal Profile</h3>
+      </div>
+      <div class="process-card">
+        <div class="process-frame">
+          <img src="/images/signal-report-stripe.jpg" alt="The Signal Report, a fan of sample pages" width="1400" height="1400" loading="lazy">
+          <span class="process-soon">Coming Soon</span>
+        </div>
+        <h3>Inside the Signal Report</h3>
       </div>
     </div>
   </div>
@@ -468,12 +493,68 @@
   </div>
 </section>
 
-<div class="band">
-  <div class="band-card">
-    <div class="quote">&ldquo;Tell me, what is it you plan to do<br>with your one wild and precious life?&rdquo;</div>
-    <span class="label">Mary Oliver, <em>The Summer Day</em></span>
+<hr class="hairline">
+
+<section class="split" id="content-style">
+  <div class="wrap split-grid">
+    <div>
+      <div class="label">With My Compliments</div>
+      <h2>Do you know your content style?</h2>
+      <p>Understanding how you naturally communicate can make creating content for your brand considerably easier.</p>
+      <p>I&rsquo;ve developed a complimentary analysis to help you discover yours.</p>
+      <a class="btn btn-line split-btn" href="/content-style/">Discover your content style</a>
+    </div>
+    <div class="split-photo"><img src="/images/content-style-result-fan.jpg" alt="A sample Content Style result, a fan of the result pages" width="1400" height="1400" loading="lazy"></div>
   </div>
-</div>
+</section>
+
+<section class="consulting" id="consulting">
+  <div class="wrap consulting-inner">
+    <div class="label">Private Consulting</div>
+    <h2>RC Bespoke</h2>
+    <p>For founders and businesses whose branding requirements call for a more personal engagement, I offer private brand consulting and design through RC Bespoke.</p>
+    <p>Each commission is developed individually, with the scope of the work determined by the needs of the business.</p>
+    <a class="btn btn-gold" href="mailto:hello@slateandsignal.studio?subject=Private%20commission%20inquiry">Inquire about a private commission</a>
+  </div>
+</section>
+
+<section class="blog-stand" id="blog">
+  <div class="wrap split-grid">
+    <div class="split-photo"><img src="/images/newsstand.jpg" alt="A black awning with a gold ampersand shelters a Manhattan newsstand, with folded papers, magazines, postcards and a small radio." width="1400" height="933" loading="lazy"></div>
+    <div>
+      <h2>The Blog</h2>
+      <p>My ongoing fascination with brands, human nature and the extraordinary things people make a living doing.</p>
+      <a class="btn btn-dark split-btn" href="/newsstand/">Visit the newsstand</a>
+    </div>
+  </div>
+</section>
+
+<section class="signup" id="list">
+  <div class="wrap signup-inner">
+    <h2>Something worth reading.</h2>
+    <p>Receive my latest articles by email.</p>
+    <form class="signup-form" id="list-form" action="https://app.kit.com/forms/9770466/subscriptions" method="post">
+      <label class="sr-only" for="list-email">Email address</label>
+      <input id="list-email" type="email" name="email_address" placeholder="Email address" autocomplete="email" required>
+      <button class="btn signup-btn" type="submit">Subscribe</button>
+    </form>
+    <p class="signup-done" id="list-done" hidden>Thank you. Check your inbox to confirm your subscription.</p>
+  </div>
+</section>
+<script>
+(function(){
+  var f=document.getElementById("list-form"), done=document.getElementById("list-done");
+  f.addEventListener("submit",function(e){
+    e.preventDefault();
+    var b=f.querySelector("button"); b.disabled=true;
+    fetch(f.action,{method:"POST",body:new FormData(f),headers:{"Accept":"application/json"}})
+      .then(function(r){ if(!r.ok) throw 0; f.hidden=true; done.hidden=false; })
+      .catch(function(){ f.submit(); });
+  });
+})();
+</script>
+
+<hr class="hairline">
 
 <section class="faq" id="faq">
   <div class="wrap">
@@ -503,45 +584,15 @@
   </div>
 </section>
 
-<section class="signup" id="list">
-  <div class="wrap signup-inner">
-    <div class="label">Subscribe to new articles</div>
-    <h2>Read new essays on founder positioning.</h2>
-    <p>Enter your email to receive our latest writings on personal brand strategy and finding your foundation sent straight to your inbox whenever we publish.</p>
-    <form class="signup-form" id="list-form" action="https://app.kit.com/forms/9770466/subscriptions" method="post">
-      <label class="sr-only" for="list-email">Email address</label>
-      <input id="list-email" type="email" name="email_address" placeholder="Email address" autocomplete="email" required>
-      <button class="btn signup-btn" type="submit">Subscribe</button>
-    </form>
-    <p class="signup-done" id="list-done" hidden>Thank you. Check your inbox to confirm your subscription.</p>
-  </div>
-</section>
-<script>
-(function(){
-  var f=document.getElementById("list-form"), done=document.getElementById("list-done");
-  f.addEventListener("submit",function(e){
-    e.preventDefault();
-    var b=f.querySelector("button"); b.disabled=true;
-    fetch(f.action,{method:"POST",body:new FormData(f),headers:{"Accept":"application/json"}})
-      .then(function(r){ if(!r.ok) throw 0; f.hidden=true; done.hidden=false; })
-      .catch(function(){ f.submit(); });
-  });
-})();
-</script>
-
-<hr class="hairline">
-
-<section class="closing" id="begin">
-  <div class="wrap">
-    <div class="label">Begin</div>
-    <a class="btn btn-dark" href="/profile/">Begin Your Signal Profile</a>
-    <p class="ps">P.S. Read our latest curated research and audio breakdowns on <a href="https://slateandsignal.substack.com/" style="text-decoration:underline;text-underline-offset:4px;" target="_blank" rel="noopener">Substack</a> before you begin. We publish deep analysis on founder positioning and brand architecture for leaders who value clarity over short-lived trends.</p>
-  </div>
-</section>
-
 <footer>
+  <div class="wrap foot-close">
+    <p class="foot-get">Get Branded.</p>
+  </div>
   <div class="wrap foot-inner">
-    <a class="foot-logo" href="#top"><img src="images/logo-white.png" alt="Slate &amp; Signal Research Based Brand Studio Logo"></a>
+    <div class="foot-brand">
+      <a class="foot-logo" href="#top"><img src="images/logo-white.png" alt="Slate &amp; Signal Research Based Brand Studio Logo"></a>
+      <span class="foot-tag">A Research-Based Brand Studio</span>
+    </div>
     <div class="foot-links">
       <a href="/about/">About</a>
       <a href="/blog/">Blog</a>
@@ -555,5 +606,41 @@
   </div>
 </footer>
 
+
+<a class="mag-btn" href="/newsstand/" aria-label="The Slate &amp; Signal Magazine: visit the newsstand">
+  <span class="mag-cover">
+    <img class="mag-logo" src="images/logo-dark.png" alt="" width="1300" height="600">
+    <img class="mag-photo" src="/newsstand/assets/what-i-see.jpg" alt="" loading="lazy">
+    <span class="mag-line">The Magazine<em>Visit the newsstand</em></span>
+  </span>
+</a>
+
+<dialog class="exit-note" id="exit-note" aria-labelledby="exit-note-title">
+  <button type="button" class="exit-note-close" aria-label="Close">&times;</button>
+  <img src="/images/newsstand.jpg" alt="" width="1400" height="933" loading="lazy">
+  <div class="exit-note-body">
+    <h2 id="exit-note-title">Before you go, you have to see this!</h2>
+    <a class="btn btn-dark" href="/newsstand/">Visit the newsstand</a>
+  </div>
+</dialog>
+<script>
+(function(){
+  var note=document.getElementById('exit-note');
+  if(!note||typeof note.showModal!=='function')return;
+  var key='ss-exit-note-seen';
+  try{if(localStorage.getItem(key))return;}catch(e){return;}
+  if(!window.matchMedia('(hover:hover) and (pointer:fine)').matches)return;
+  var ready=false;setTimeout(function(){ready=true;},4000);
+  function show(e){
+    if(!ready||e.relatedTarget||e.clientY>0)return;
+    document.removeEventListener('mouseout',show);
+    try{localStorage.setItem(key,'1');}catch(err){}
+    note.showModal();
+  }
+  document.addEventListener('mouseout',show);
+  note.querySelector('.exit-note-close').addEventListener('click',function(){note.close();});
+  note.addEventListener('click',function(e){if(e.target===note)note.close();});
+})();
+</script>
 </body>
 </html>
