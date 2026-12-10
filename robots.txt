@@ -14,6 +14,12 @@ Sitemap: https://slateandsignal.studio/sitemap.xml
 # Signal Report lookup page, passcode only, never indexed.
 Disallow: /my-report/
 
+# Templates, parked drafts and individual client files: never indexed.
+Disallow: /profiles/
+Disallow: /_parked/
+Disallow: /dossier-assets/template/
+Disallow: /report-assets/template/
+
 # AI answer engines and search crawlers, named individually.
 # Same private paths stay closed to every crawler.
 
@@ -23,6 +29,10 @@ Disallow: /p/
 Disallow: /r/
 Disallow: /cc/
 Disallow: /my-report/
+Disallow: /profiles/
+Disallow: /_parked/
+Disallow: /dossier-assets/template/
+Disallow: /report-assets/template/
 
 User-agent: OAI-SearchBot
 Allow: /
@@ -30,6 +40,10 @@ Disallow: /p/
 Disallow: /r/
 Disallow: /cc/
 Disallow: /my-report/
+Disallow: /profiles/
+Disallow: /_parked/
+Disallow: /dossier-assets/template/
+Disallow: /report-assets/template/
 
 User-agent: ChatGPT-User
 Allow: /
@@ -37,6 +51,10 @@ Disallow: /p/
 Disallow: /r/
 Disallow: /cc/
 Disallow: /my-report/
+Disallow: /profiles/
+Disallow: /_parked/
+Disallow: /dossier-assets/template/
+Disallow: /report-assets/template/
 
 User-agent: ClaudeBot
 Allow: /
@@ -44,6 +62,10 @@ Disallow: /p/
 Disallow: /r/
 Disallow: /cc/
 Disallow: /my-report/
+Disallow: /profiles/
+Disallow: /_parked/
+Disallow: /dossier-assets/template/
+Disallow: /report-assets/template/
 
 User-agent: Claude-SearchBot
 Allow: /
@@ -51,6 +73,10 @@ Disallow: /p/
 Disallow: /r/
 Disallow: /cc/
 Disallow: /my-report/
+Disallow: /profiles/
+Disallow: /_parked/
+Disallow: /dossier-assets/template/
+Disallow: /report-assets/template/
 
 User-agent: Claude-User
 Allow: /
@@ -58,6 +84,10 @@ Disallow: /p/
 Disallow: /r/
 Disallow: /cc/
 Disallow: /my-report/
+Disallow: /profiles/
+Disallow: /_parked/
+Disallow: /dossier-assets/template/
+Disallow: /report-assets/template/
 
 User-agent: PerplexityBot
 Allow: /
@@ -65,6 +95,10 @@ Disallow: /p/
 Disallow: /r/
 Disallow: /cc/
 Disallow: /my-report/
+Disallow: /profiles/
+Disallow: /_parked/
+Disallow: /dossier-assets/template/
+Disallow: /report-assets/template/
 
 User-agent: Perplexity-User
 Allow: /
@@ -72,6 +106,10 @@ Disallow: /p/
 Disallow: /r/
 Disallow: /cc/
 Disallow: /my-report/
+Disallow: /profiles/
+Disallow: /_parked/
+Disallow: /dossier-assets/template/
+Disallow: /report-assets/template/
 
 User-agent: Google-Extended
 Allow: /
@@ -79,6 +117,10 @@ Disallow: /p/
 Disallow: /r/
 Disallow: /cc/
 Disallow: /my-report/
+Disallow: /profiles/
+Disallow: /_parked/
+Disallow: /dossier-assets/template/
+Disallow: /report-assets/template/
 
 User-agent: Applebot
 Allow: /
@@ -86,6 +128,10 @@ Disallow: /p/
 Disallow: /r/
 Disallow: /cc/
 Disallow: /my-report/
+Disallow: /profiles/
+Disallow: /_parked/
+Disallow: /dossier-assets/template/
+Disallow: /report-assets/template/
 
 User-agent: Applebot-Extended
 Allow: /
@@ -93,6 +139,10 @@ Disallow: /p/
 Disallow: /r/
 Disallow: /cc/
 Disallow: /my-report/
+Disallow: /profiles/
+Disallow: /_parked/
+Disallow: /dossier-assets/template/
+Disallow: /report-assets/template/
 
 User-agent: Amazonbot
 Allow: /
@@ -100,6 +150,10 @@ Disallow: /p/
 Disallow: /r/
 Disallow: /cc/
 Disallow: /my-report/
+Disallow: /profiles/
+Disallow: /_parked/
+Disallow: /dossier-assets/template/
+Disallow: /report-assets/template/
 
 User-agent: Bingbot
 Allow: /
@@ -107,6 +161,10 @@ Disallow: /p/
 Disallow: /r/
 Disallow: /cc/
 Disallow: /my-report/
+Disallow: /profiles/
+Disallow: /_parked/
+Disallow: /dossier-assets/template/
+Disallow: /report-assets/template/
 
 User-agent: CCBot
 Allow: /
@@ -114,6 +172,10 @@ Disallow: /p/
 Disallow: /r/
 Disallow: /cc/
 Disallow: /my-report/
+Disallow: /profiles/
+Disallow: /_parked/
+Disallow: /dossier-assets/template/
+Disallow: /report-assets/template/
 
 User-agent: meta-externalagent
 Allow: /
@@ -121,6 +183,10 @@ Disallow: /p/
 Disallow: /r/
 Disallow: /cc/
 Disallow: /my-report/
+Disallow: /profiles/
+Disallow: /_parked/
+Disallow: /dossier-assets/template/
+Disallow: /report-assets/template/
 
 User-agent: Bytespider
 Allow: /
@@ -128,6 +194,10 @@ Disallow: /p/
 Disallow: /r/
 Disallow: /cc/
 Disallow: /my-report/
+Disallow: /profiles/
+Disallow: /_parked/
+Disallow: /dossier-assets/template/
+Disallow: /report-assets/template/
 
 User-agent: cohere-ai
 Allow: /
@@ -135,6 +205,10 @@ Disallow: /p/
 Disallow: /r/
 Disallow: /cc/
 Disallow: /my-report/
+Disallow: /profiles/
+Disallow: /_parked/
+Disallow: /dossier-assets/template/
+Disallow: /report-assets/template/
 
 User-agent: DuckAssistBot
 Allow: /
@@ -142,6 +216,10 @@ Disallow: /p/
 Disallow: /r/
 Disallow: /cc/
 Disallow: /my-report/
+Disallow: /profiles/
+Disallow: /_parked/
+Disallow: /dossier-assets/template/
+Disallow: /report-assets/template/
 
 User-agent: MistralAI-User
 Allow: /
@@ -149,3 +227,7 @@ Disallow: /p/
 Disallow: /r/
 Disallow: /cc/
 Disallow: /my-report/
+Disallow: /profiles/
+Disallow: /_parked/
+Disallow: /dossier-assets/template/
+Disallow: /report-assets/template/
