@@ -144,7 +144,7 @@ const display = [
   { shelf: 'magazines', item: 3, x: 64.0, y: 54.0, width: 13.0, height: 19.0, tilt: 1.8 },
   { shelf: 'editions', item: 0, x: 34.9, y: 76.7, width: 13.6, height: 20.3, tilt: -1.5 },
   { shelf: 'editions', item: 1, x: 49.9, y: 76.7, width: 13.2, height: 20.0, tilt: -.5 },
-  { shelf: 'editions', item: 2, x: 64.8, y: 76.5, width: 13.2, height: 20.0, tilt: 1.0 },
+  { shelf: 'editions', item: 3, x: 64.8, y: 76.5, width: 13.2, height: 20.0, tilt: 1.0 },
   { shelf: 'editions', x: 17.4, y: 69.6, width: 14.5, height: 9.3, type: 'portfolio-sign' },
   { shelf: 'radio', x: 53, y: 92.2, width: 12.5, height: 9.1, type: 'radio' },
   { shelf: 'radio', x: 70.2, y: 92.2, width: 18.1, height: 9.6, type: 'podcast-sign' },

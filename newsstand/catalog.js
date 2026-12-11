@@ -68,6 +68,8 @@ window.newsstandCatalog = [
         status: "Concept case study", cover: "assets/portfolio-harrow-and-vane.jpg", action: "Open the case study", url: "assets/harrow-and-vane.pdf" },
       { id: "report-sample", title: "The Signal Report", description: "A public sample of the Slate & Signal brand dossier.",
         status: "Sample report", cover: "assets/portfolio-signal-report.jpg", url: "https://slateandsignal.studio/sample/report/" },
+      { id: "jordan-report", title: "The Signal Report: Jordan Lane", description: "A second public sample of the Slate & Signal Signal Report.",
+        status: "Sample report", cover: "assets/portfolio-jordan-report.jpg", url: "https://slateandsignal.studio/sample/jordan-lane/" },
       { id: "silk-weather", title: "Silk Weather", description: "Brand identity by RC Bespoke.",
         status: "RC Bespoke", cover: "assets/portfolio-silk-weather.jpg", action: "Open the portfolio", url: "assets/silk-weather.pdf" }
     ]
