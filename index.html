@@ -540,18 +540,6 @@
   .exit-note h2{margin:0 0 24px;font-size:clamp(28px,3vw,36px);}
   .exit-note-close{position:absolute;top:10px;right:10px;width:40px;height:40px;border:0;background:var(--white);color:var(--black);font-size:24px;line-height:1;cursor:pointer;}
   .exit-note-close:focus-visible,.exit-note .btn:focus-visible{outline:2px solid var(--black);outline-offset:3px;}
-  /* Magazine button 2026-12-10: a small magazine in the corner that opens the newsstand */
-  .mag-btn{position:fixed;right:28px;bottom:28px;z-index:60;width:118px;display:block;transform:rotate(-7deg);transform-origin:70% 90%;animation:mag-sway 7s ease-in-out infinite;transition:transform .35s ease;}
-  .mag-btn .mag-cover{display:block;background:#ffffff;border:1px solid #d9d6cf;padding:7px 7px 9px;box-shadow:6px 10px 22px rgba(13,13,13,.28),1px 1px 0 #ffffff,3px 3px 0 #e9e5dc,4px 4px 0 #d9d6cf;}
-  .mag-btn img.mag-logo{display:block;height:auto;width:84%;margin:0 auto 5px;}
-  .mag-btn .mag-photo{display:block;height:auto;width:100%;aspect-ratio:4/5;object-fit:cover;}
-  .mag-btn .mag-line{display:block;margin-top:6px;font-family:var(--serif);font-size:13px;line-height:1.1;text-align:center;color:var(--black);}
-  .mag-btn .mag-line em{display:block;font-family:var(--sans);font-style:normal;font-size:7.5px;letter-spacing:.2em;text-transform:uppercase;margin-top:4px;}
-  .mag-btn:hover,.mag-btn:focus-visible{animation:none;transform:rotate(0deg) translateY(-8px) scale(1.07);}
-  .mag-btn:focus-visible{outline:2px solid var(--black);outline-offset:6px;}
-  @keyframes mag-sway{0%,72%,100%{transform:rotate(-7deg);}78%{transform:rotate(-3deg) translateY(-4px);}84%{transform:rotate(-9deg);}90%{transform:rotate(-6deg);}}
-  @media(max-width:700px){.mag-btn{width:78px;right:14px;bottom:14px;}.mag-btn .mag-cover{padding:5px 5px 6px;}.mag-btn .mag-line{font-size:10px;}.mag-btn .mag-line em{display:none;}}
-  @media(prefers-reduced-motion:reduce){.mag-btn{animation:none;}}
 </style>
   <!-- Google tag (gtag.js) -->
 
@@ -839,14 +827,6 @@
     </div>
   </div>
 </footer>
-
-<a class="mag-btn" href="/newsstand/" aria-label="The Slate &amp; Signal Magazine: visit the newsstand">
-  <span class="mag-cover">
-    <img decoding="async" class="mag-logo" src="images/logo-dark.png" alt="" width="1300" height="600">
-    <img decoding="async" height="534" width="800" class="mag-photo" src="/newsstand/assets/what-i-see.jpg" alt="" loading="lazy">
-    <span class="mag-line">The Magazine<em>Visit the newsstand</em></span>
-  </span>
-</a>
 
 <dialog class="exit-note" id="exit-note" aria-labelledby="exit-note-title">
   <button type="button" class="exit-note-close" aria-label="Close">&times;</button>
