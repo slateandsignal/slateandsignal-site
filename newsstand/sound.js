@@ -3,6 +3,7 @@
 const streetAmbience = document.querySelector('#street-ambience');
 const recordingPath = 'assets/new-york-street-ambience.mp3';
 streetAmbience.src = window.newsstandPreviewAssets?.[recordingPath] || recordingPath;
+streetAmbience.volume = 0.6; // Raquel 2026-12-10: a little quieter
 
 let playbackRequest;
 

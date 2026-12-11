@@ -479,19 +479,24 @@
   #content-style p.cs-reveal{font-family:var(--serif);font-style:italic;font-size:1.6em;line-height:1.2;margin:18px 0;}
   #content-style p.cs-sign{font-family:var(--serif);font-style:italic;font-size:1.15em;line-height:1.4;margin-top:22px;}
   #content-style .cs-sign span{font-size:1.5em;}
-  /* RC Bespoke: a separate consultancy, shown in its own colors after the Slate & Signal sections */
-  .consulting{padding:20px 0 110px;}
-  .consulting-wrap{display:flex;justify-content:flex-end;}
-  .rc-card{width:100%;max-width:470px;background:#faf8f5;border:1px solid #e5ddd8;font-family:Georgia,serif;color:#352e30;text-align:left;box-shadow:0 18px 40px rgba(53,46,48,.08);}
+  /* RC Bespoke private consulting, in the wine of the RC Bespoke photographs (#5B2D34), after the Slate & Signal sections */
+  .consulting{padding:30px 0 110px;}
+  .consulting-wrap{display:grid;grid-template-columns:1fr 470px;gap:60px;align-items:center;}
+  .rc-intro{text-align:right;font-family:Georgia,serif;}
+  .rc-intro h2{font-family:Georgia,serif;font-weight:400;font-size:clamp(40px,4.4vw,60px);line-height:1.08;margin:12px 0 0;color:#352e30;}
+  .rc-card{width:100%;background:#faf8f5;border:1px solid #e5ddd8;font-family:Georgia,serif;color:#352e30;text-align:left;box-shadow:0 18px 40px rgba(53,46,48,.08);}
   .rc-photo{display:block;width:100%;height:210px;object-fit:cover;}
-  .rc-body{padding:30px 34px 36px;position:relative;}
-  .rc-mark{position:absolute;top:-34px;right:28px;width:64px;height:auto;background:#faf8f5;border-radius:50%;padding:9px;border:1px solid #e5ddd8;}
-  .rc-label{font-family:Georgia,serif;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#862D50;}
-  .rc-card h2{font-family:Georgia,serif;font-weight:400;font-size:34px;line-height:1.15;margin:10px 0 14px;color:#352e30;}
+  .rc-body{padding:34px 34px 36px;position:relative;}
+  .rc-card .rc-body p:first-of-type{margin-right:100px;}
+  .rc-lockup{position:absolute;top:-44px;right:26px;display:flex;flex-direction:column;align-items:center;width:88px;}
+  .rc-circle{display:flex;align-items:center;justify-content:center;width:88px;height:88px;border-radius:50%;background:#fff;border:1px solid #e5ddd8;box-shadow:0 4px 12px rgba(53,46,48,.12);}
+  .rc-circle img{width:56px;height:auto;}
+  .rc-word{margin-top:8px;font-family:Georgia,serif;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#5B2D34;padding-left:.26em;}
   .rc-card p{font-family:Georgia,serif;font-size:16px;line-height:1.65;color:#4a4144;margin:0 0 12px;}
-  .rc-btn{display:inline-block;margin-top:14px;padding:13px 22px;border:1px solid #862D50;color:#862D50;font-family:Georgia,serif;font-size:15px;text-decoration:none;background:#fff;transition:background .2s,color .2s;}
-  .rc-btn:hover,.rc-btn:focus-visible{background:#862D50;color:#fff;}
-  @media(max-width:700px){.consulting{padding:10px 0 80px;}.rc-card{max-width:none;}.rc-body{padding:26px 24px 30px;}}
+  .rc-btn{display:inline-block;margin-top:14px;padding:13px 22px;border:1px solid #5B2D34;color:#5B2D34;font-family:Georgia,serif;font-size:15px;text-decoration:none;background:#fff;transition:background .2s,color .2s;}
+  .rc-btn:hover,.rc-btn:focus-visible{background:#5B2D34;color:#fff;}
+  @media(max-width:900px){.consulting-wrap{grid-template-columns:1fr;gap:26px;}.rc-intro{text-align:left;}}
+  @media(max-width:700px){.consulting{padding:10px 0 80px;}.rc-body{padding:30px 24px 30px;}}
   .hero-sign{margin-top:42px;}
   .hero-sign img{width:190px;height:auto;}
   .hero-sign .label{display:block;margin-top:10px;}
@@ -589,6 +594,13 @@
   <div class="hero-photo" role="img" aria-label="Evidence-Based Brand Strategy and Signal Extraction for Founders"></div>
 </header>
 
+<section class="verse">
+  <div class="wrap">
+    <p>&ldquo;There is no greater agony than bearing an untold story inside you.&rdquo;</p>
+    <cite class="label">Maya Angelou, <em>I Know Why the Caged Bird Sings</em></cite>
+  </div>
+</section>
+
 <section class="choose" id="begin">
   <div class="wrap">
     <h2>Where are you in the process?</h2>
@@ -610,6 +622,13 @@
         <a class="btn btn-gold" href="/report/">Explore the Report</a>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="verse">
+  <div class="wrap">
+    <p>&ldquo;Normality is a paved road: it&rsquo;s comfortable to walk, but no flowers grow.&rdquo;</p>
+    <cite class="label">Often attributed to Vincent van Gogh</cite>
   </div>
 </section>
 
@@ -747,6 +766,13 @@
 
 <hr class="hairline">
 
+<div class="band">
+  <div class="band-card">
+    <div class="quote">&ldquo;Tell me, what is it you plan to do<br>with your one wild and precious life?&rdquo;</div>
+    <span class="label">Mary Oliver, <em>The Summer Day</em></span>
+  </div>
+</div>
+
 <section class="faq" id="faq">
   <div class="wrap">
     <h2>Frequently Asked Questions</h2>
@@ -777,12 +803,13 @@
 
 <section class="consulting" id="consulting" aria-labelledby="consulting-title">
   <div class="wrap consulting-wrap">
+    <div class="rc-intro">
+      <h2 id="consulting-title">Private Consulting</h2>
+    </div>
     <div class="rc-card">
       <img class="rc-photo" src="/images/rc-bespoke-archway.jpg" alt="A sunlit stone archway opening onto olive trees and hills" width="918" height="516" loading="lazy" decoding="async">
       <div class="rc-body">
-        <img class="rc-mark" src="/images/rc-bespoke-monogram.svg" alt="RC Bespoke monogram" width="1019" height="978" loading="lazy" decoding="async">
-        <div class="rc-label">Private Consulting</div>
-        <h2 id="consulting-title">RC Bespoke</h2>
+        <div class="rc-lockup" role="img" aria-label="RC Bespoke"><span class="rc-circle"><img src="/images/rc-bespoke-monogram.svg" alt="" width="1019" height="978" loading="lazy" decoding="async"></span><span class="rc-word">Bespoke</span></div>
         <p>For founders and businesses whose branding requirements call for a more personal engagement, I offer private brand consulting and design through RC Bespoke.</p>
         <p>Each commission is developed individually, with the scope of the work determined by the needs of the business.</p>
         <a class="rc-btn" href="mailto:hello@slateandsignal.studio?subject=Private%20consulting%20inquiry">Inquire about private consulting</a>
