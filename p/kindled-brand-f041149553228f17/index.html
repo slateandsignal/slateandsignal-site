@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Kindled brand files | Slate &amp; Signal</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+<style>
+  :root{--black:#0A0A0A;--white:#FFFFFF;--gold:#FFDE7A;--serif:'Cormorant Garamond',Georgia,serif;--sans:'DM Sans',-apple-system,sans-serif;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--black);color:var(--white);font-family:var(--sans);font-weight:300;min-height:100vh;padding:72px 20px 56px;}
+  main{max-width:640px;margin:0 auto;}
+  .brand{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:28px;}
+  h1{font-family:var(--serif);font-weight:400;font-size:52px;line-height:1.05;margin-bottom:14px;}
+  p{font-size:17px;line-height:1.6;color:#DDDDDD;}
+  .file{border-top:1px solid #2A2A2A;padding:30px 0;}
+  .files{margin-top:36px;border-bottom:1px solid #2A2A2A;}
+  h2{font-family:var(--serif);font-size:30px;font-weight:400;margin-bottom:6px;}
+  button{font-family:var(--sans);font-size:15px;font-weight:500;padding:15px 24px;margin-top:18px;background:var(--gold);color:var(--black);border:0;border-radius:2px;cursor:pointer;}
+  button:disabled{cursor:wait;}
+  button:focus-visible{outline:2px solid var(--white);outline-offset:3px;}
+  .msg{margin-top:12px;font-size:15px;}
+  a{color:var(--gold);}
+  [hidden]{display:none;}
+  @media(max-width:520px){body{padding-top:48px;}h1{font-size:40px;}button{width:100%;}}
+</style>
+</head>
+<body>
+<main>
+  <p class="brand">Slate &amp; Signal</p>
+  <h1>Your Kindled brand files</h1>
+  <div id="locked"><p>Please open this page from <a href="/my-report/">slateandsignal.studio/my-report</a> with your passcode.</p></div>
+  <div id="open" hidden>
+    <p>Download both files and keep them somewhere you can find them. You can come back to this page whenever you need them again.</p>
+    <div class="files">
+      <section class="file">
+        <h2>Brand portfolio</h2>
+        <p>A PDF with your logos, your color codes and design ideas for your products.</p>
+        <button type="button" data-src="portfolio.bin" data-name="Kindled Brand Portfolio.pdf" data-type="application/pdf">Download your portfolio (2 MB)</button>
+        <p class="msg" role="status"></p>
+      </section>
+      <section class="file">
+        <h2>Logo files</h2>
+        <p>A zip file with every logo in every color, for your website, Canva and printing. It is easiest to open on a computer. Double-click it and the folders will appear.</p>
+        <button type="button" data-src="logos.bin" data-name="Kindled Logo Files.zip" data-type="application/zip">Download your logos (6 MB)</button>
+        <p class="msg" role="status"></p>
+      </section>
+    </div>
+  </div>
+</main>
+<script>
+  // Files are AES-GCM encrypted (first 12 bytes are the iv). The key arrives after the # from the client's encrypted /my-report/ list.
+  const raw = location.hash.slice(1);
+  if (/^[0-9a-f]{64}$/.test(raw)) {
+    document.getElementById('locked').hidden = true;
+    document.getElementById('open').hidden = false;
+  }
+  const keyBytes = Uint8Array.from(raw.match(/../g) || [], h => parseInt(h, 16));
+  document.querySelectorAll('button').forEach(b => b.addEventListener('click', async () => {
+    const msg = b.nextElementSibling;
+    b.disabled = true; msg.textContent = 'Getting your file.';
+    try {
+      const res = await fetch(b.dataset.src);
+      if (!res.ok) throw new Error(res.status);
+      const data = new Uint8Array(await res.arrayBuffer());
+      const key = await crypto.subtle.importKey('raw', keyBytes, 'AES-GCM', false, ['decrypt']);
+      const plain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: data.slice(0, 12) }, key, data.slice(12));
+      const url = URL.createObjectURL(new Blob([plain], { type: b.dataset.type }));
+      const a = document.createElement('a');
+      a.href = url; a.download = b.dataset.name;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 60000);
+      msg.textContent = 'Your file is in your Downloads folder.';
+    } catch (e) {
+      msg.textContent = 'The file did not download. Please try again, or email hello@slateandsignal.studio.';
+    }
+    b.disabled = false;
+  }));
+</script>
+</body>
+</html>
