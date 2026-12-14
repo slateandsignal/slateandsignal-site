@@ -1,5 +1,11 @@
 window.ARTICLES = [
   {
+    "title": "All together now!",
+    "subtitle": "What an unexpected professional direction can do for someone.",
+    "url": "https://slateandsignal.studio/blog/unexpected-career-direction-ai-film/",
+    "image": "../images/blog/slate-and-signal-unexpected-career-direction-ai-film-damon-kenrick-cover.jpg"
+  },
+  {
     "title": "Where Am I Supposed to Find $30,000?",
     "subtitle": "One of the more personal reasons I built Slate & Signal.",
     "url": "https://slateandsignal.studio/blog/where-am-i-supposed-to-find-30000/",

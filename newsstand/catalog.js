@@ -4,6 +4,10 @@ window.newsstandCatalog = [
   {
     id: "magazines", title: "Magazines", detail: "Substack articles", layout: "magazine",
     action: "Read on Substack", direct: true, items: [
+      { id: "all-together-now", title: "All together now!", short: "All together now!",
+        description: "What an unexpected professional direction can do for someone.",
+        cover: "/images/blog/slate-and-signal-unexpected-career-direction-ai-film-damon-kenrick-cover.jpg", action: "Read on the blog",
+        url: "https://slateandsignal.studio/blog/unexpected-career-direction-ai-film/" },
       { id: "thirty-thousand", title: "Where Am I Supposed to Find $30,000?", short: "Where Am I Supposed to Find $30,000?",
         description: "A branding engagement can cost $30,000. Why the people who need branding most can least afford it, and why Raquel built Slate & Signal.",
         cover: "/images/blog/slate-and-signal-where-am-i-supposed-to-find-30000-portrait-cover.jpg", action: "Read on the blog",
