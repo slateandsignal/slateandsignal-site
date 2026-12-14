@@ -91,7 +91,7 @@ window.ARTICLES = [
   },
   {
     "title": "What a Personal Brand Is: ACTUALLY",
-    "subtitle": "You already have one. Building a business simply means learning how to translate it.",
+    "subtitle": "You've been developing one your entire life, quite possibly without your knowledge or consent.",
     "url": "https://slateandsignal.studio/blog/what-a-personal-brand-is.html",
     "image": "../images/blog/what-a-personal-brand-is.png"
   }
