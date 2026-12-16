@@ -1284,7 +1284,28 @@ img { display:block; width:100%; height:100%; object-fit:cover; }
   window.addEventListener('resize', fitStage);
 
   document.getElementById('creplay').addEventListener('click', animate);
-  window.addEventListener('load', () => { fitStage(); setTimeout(animate, 800); });
+
+  // 2026-12-16: the constellation used to start from the window 'load' event, which does not fire
+  // until every photograph has finished downloading. Every node, label and line begins at opacity 0
+  // and is only revealed by animate(), so on a slow connection the panel stayed blank and the reader
+  // had to resize the window to bring it back. Only the trigger moved. The animation, its timings,
+  // the layout, the colours and the design are unchanged. fitStage also re-runs through a
+  // ResizeObserver, so the star map is never measured before layout has settled.
+  function startConstellation() {
+    fitStage();
+    requestAnimationFrame(fitStage);
+    setTimeout(animate, 800);
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', startConstellation);
+  } else {
+    startConstellation();
+  }
+  window.addEventListener('load', fitStage);
+  if (window.ResizeObserver) {
+    const outerEl = document.getElementById('cstage-outer');
+    if (outerEl) new ResizeObserver(fitStage).observe(outerEl);
+  }
 })();
 </script>
 </section>
