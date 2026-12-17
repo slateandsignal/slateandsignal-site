@@ -81,3 +81,7 @@
 .report .button{background:rgba(255,222,122,.045);border:1px solid rgba(255,222,122,.66);color:#f6f2e7;box-shadow:none}
 .report .button:hover,.report .button:focus-visible{background:var(--yellow);border-color:var(--yellow);color:var(--ink);box-shadow:0 8px 25px #0002}
 .report .button:active{transform:none}
+
+
+/* Preserve the original gold ampersand on white. */
+.site-header .wordmark .amp{filter:drop-shadow(0 1px .75px rgba(52,43,32,.48))}
