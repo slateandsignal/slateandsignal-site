@@ -17,10 +17,25 @@
     } catch (_) {}
     try { return sessionStorage.getItem(KEY) || ''; } catch (_) { return ''; }
   }
+  /* Label format: source__medium__campaign__content. A missing part reads "none", so the order never shifts. */
+  function part(v) { return clean(v).replace(/_{2,}/g, '_').replace(/^_+|_+$/g, '').slice(0, 45) || 'none'; }
+  /* An untagged visit from another site is labelled with that site's name only, never its full address. */
+  function fromReferrer() {
+    try {
+      var host = new URL(document.referrer).hostname.replace(/^www\./, '');
+      if (!host || /(^|\.)(slateandsignal\.studio|stripe\.com)$/.test(host)) return '';
+      return part(host.replace(/\./g, '-')) + '__referral__none__none';
+    } catch (_) { return ''; }
+  }
   var p = new URLSearchParams(window.location.search);
-  var src = clean(p.get('utm_source')), content = clean(p.get('utm_content'));
-  var ref = src ? src + (content ? '_' + content : '') : '';
-  if (ref) save(ref); else ref = load(); /* The most recent tagged visit wins. */
+  var ref = '';
+  if (clean(p.get('utm_source'))) {
+    ref = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].map(function (k) { return part(p.get(k)); }).join('__');
+    save(ref); /* The most recent tagged visit wins. */
+  } else {
+    ref = load();
+    if (!ref && (ref = fromReferrer())) save(ref); /* A referring site never replaces a saved campaign. */
+  }
   if (!/^[a-z0-9_-]{1,200}$/.test(ref)) return;
   var links = document.querySelectorAll('a[href^="https://buy.stripe.com/"]');
   for (var i = 0; i < links.length; i++) {
