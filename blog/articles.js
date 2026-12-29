@@ -1,5 +1,11 @@
 window.ARTICLES = [
   {
+    "title": "Dare Ya to Pivot Me | Challenge accepted!",
+    "subtitle": "An unusual Christmas gift for the woman behind Pivot Madam.",
+    "url": "https://slateandsignal.studio/blog/turn-your-experience-into-a-business/",
+    "image": "../images/blog/slate-and-signal-turn-your-experience-into-a-business-pivot-challenge-cover.jpg"
+  },
+  {
     "title": "All together now!",
     "subtitle": "What an unexpected professional direction can do for someone.",
     "url": "https://slateandsignal.studio/blog/unexpected-career-direction-ai-film/",

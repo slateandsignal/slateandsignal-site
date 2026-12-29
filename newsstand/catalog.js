@@ -4,6 +4,10 @@ window.newsstandCatalog = [
   {
     id: "magazines", title: "Magazines", detail: "Substack articles", layout: "magazine",
     action: "Read on Substack", direct: true, items: [
+      { id: "dare-ya-to-pivot-me", title: "Dare Ya to Pivot Me | Challenge accepted!", short: "Dare Ya to Pivot Me",
+        description: "An unusual Christmas gift for the woman behind Pivot Madam.",
+        cover: "/images/blog/slate-and-signal-turn-your-experience-into-a-business-pivot-challenge-cover.jpg", action: "Read on the blog",
+        url: "https://slateandsignal.studio/blog/turn-your-experience-into-a-business/" },
       { id: "all-together-now", title: "All together now!", short: "All together now!",
         description: "What an unexpected professional direction can do for someone.",
         cover: "/images/blog/slate-and-signal-unexpected-career-direction-ai-film-damon-kenrick-cover.jpg", action: "Read on the blog",
