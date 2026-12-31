@@ -1,5 +1,11 @@
 window.ARTICLES = [
   {
+    "title": "Congratulations! Your Business Is Doing Well. Now What?",
+    "subtitle": "An argument for developing a brand before your success makes it waaay more complicated.",
+    "url": "https://slateandsignal.studio/blog/when-to-brand-your-business/",
+    "image": "../images/blog/slate-and-signal-when-to-brand-your-business-bougie-jam-cover.jpg"
+  },
+  {
     "title": "Dare Ya to Pivot Me | Challenge accepted!",
     "subtitle": "An unusual Christmas gift for the woman behind Pivot Madam.",
     "url": "https://slateandsignal.studio/blog/turn-your-experience-into-a-business/",

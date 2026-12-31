@@ -4,6 +4,10 @@ window.newsstandCatalog = [
   {
     id: "magazines", title: "Magazines", detail: "Substack articles", layout: "magazine",
     action: "Read on Substack", direct: true, items: [
+      { id: "when-to-brand-your-business", title: "Congratulations! Your Business Is Doing Well. Now What?", short: "Your Business Is Doing Well",
+        description: "An argument for developing a brand before your success makes it waaay more complicated.",
+        cover: "/images/blog/slate-and-signal-when-to-brand-your-business-bougie-jam-cover.jpg", action: "Read on the blog",
+        url: "https://slateandsignal.studio/blog/when-to-brand-your-business/" },
       { id: "dare-ya-to-pivot-me", title: "Dare Ya to Pivot Me | Challenge accepted!", short: "Dare Ya to Pivot Me",
         description: "An unusual Christmas gift for the woman behind Pivot Madam.",
         cover: "/images/blog/slate-and-signal-turn-your-experience-into-a-business-pivot-challenge-cover.jpg", action: "Read on the blog",
