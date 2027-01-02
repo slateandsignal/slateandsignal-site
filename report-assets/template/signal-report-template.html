@@ -270,6 +270,25 @@ img { display:block; width:100%; height:100%; object-fit:cover; }
 <style id="ss-wrap-fix">/* Raquel 2026-11-12: long source links and grid boxes must wrap inside a phone screen (blind spot page ran off the right edge). */.eco-grid>*,.eco-box{min-width:0;}.eco-box p,.bs-src,.bs-src em{overflow-wrap:anywhere;word-break:break-word;}</style>
 <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<style id="ss-ecosystem-layout">/* Raquel 2027-01-01: Proof Points sit under the Content Ecosystem heading with three stacked glass boxes, so Stories to Document can run as long as it needs and never meets them. The boxes are in the page flow. Never pin them to the bottom again. */
+.ecosystem { grid-template-rows:auto 1fr; row-gap:0; }
+.ecosystem > .eco-grid { grid-column:2; grid-row:1 / span 2; align-content:start; }
+.ecosystem > .eco-grid > .eco-box { translate:none !important; }
+.ecosystem .proof-title { margin-top:30px; font-size:16px; font-weight:700; color:#111; }
+.ecosystem .proof-intro { margin-top:10px; font-size:15px; line-height:1.6; }
+.ecosystem > .exp-strip { position:static; grid-column:1; grid-row:2; align-self:start; display:grid; grid-template-columns:1fr; gap:14px; margin-top:24px; padding:0; border:0; border-radius:0; background:none; }
+.ecosystem .exp-item { gap:12px; align-items:center; padding:18px 16px; min-width:0; border:1px solid rgba(17,17,17,.10); border-radius:12px; background:linear-gradient(145deg, rgba(255,255,255,.92), rgba(255,255,255,.5)); -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px); box-shadow:inset 0 1px 0 #fff, 0 12px 30px rgba(0,0,0,.07); }
+.ecosystem .exp-item:last-child { border-right:1px solid rgba(17,17,17,.10); }
+/* Filled, never hollow: each proof point is complete. */
+.ecosystem .exp-icon { flex:0 0 22px; width:22px; height:22px; border-radius:50%; background:var(--gold); font-size:0; line-height:0; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+.ecosystem .exp-item p { min-width:0; overflow-wrap:break-word; }
+@media(max-width:760px) {
+  .ecosystem > div, .ecosystem > .eco-grid, .ecosystem > .exp-strip { grid-column:1; grid-row:auto; }
+  .ecosystem > .exp-strip { order:1; margin-top:0; }
+  .ecosystem > .eco-grid { order:2; }
+  .ecosystem { grid-template-rows:none; row-gap:24px; }
+}
+</style>
 </head>
 <body>
 <div class="report">
@@ -1320,8 +1339,8 @@ img { display:block; width:100%; height:100%; object-fit:cover; }
 <div>
 <div class="page-num">06 <span class="numline"></span></div>
 <h2>CONTENT<br/>ECOSYSTEM</h2>
-<p class="sub" style="translate:1px 41px;"><br/></p><p class="sub"><br/></p><p class="sub"><br/></p><p class="sub"><br/></p><p class="sub"><br/></p><p class="sub"><br/></p><p class="sub"><br/></p><p class="sub"><br/></p><p class="sub"><br/></p><p class="sub"><br/></p><p class="sub"><br/></p><p class="sub"><br/></p><p class="sub"><strong style="background-color: initial; color: rgb(17, 17, 17); font-size: 16px;">Proof Points</strong></p><p><br/></p><p><br/></p><p>
-Three real experiences from your answers that show why you have credibility in your niche.</p>
+<p class="proof-title">Proof Points</p>
+<p class="proof-intro">Three real experiences that prove your credibility.</p>
 </div>
 <div class="eco-grid">
 <div class="eco-box"><div class="label" style="font-weight:700; font-size:12px;">Primary Content Pillars</div><p>{{PILLAR 1 NAME}}</p><p>{{PILLAR 2 NAME}}</p><p>{{PILLAR 3 NAME}}</p></div>
