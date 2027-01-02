@@ -114,7 +114,7 @@ img { display:block; width:100%; height:100%; object-fit:cover; }
 .card-value { font-family:var(--serif); font-size:38px; line-height:1.08; }
 .strength-num { font-family:var(--serif); font-size:64px; line-height:.9; margin-bottom:18px; }
 .strength-track { height:5px; background:rgba(17,17,17,.15); border-radius:99px; overflow:hidden; margin-bottom:18px; }
-.strength-fill { height:100%; width:30%; background:var(--gold); border-radius:99px; }
+.strength-fill { height:100%; width:0; background:var(--gold); border-radius:99px; }
 .bullets { list-style:none; margin-top:2px; }
 .bullets li { font-size:18px; margin:10px 0; display:flex; gap:14px; align-items:center; }
 .bullets li::before { content:''; width:9px; height:9px; border-radius:99px; background:var(--gold); flex:0 0 auto; }
@@ -270,6 +270,8 @@ img { display:block; width:100%; height:100%; object-fit:cover; }
 <style id="ss-wrap-fix">/* Raquel 2026-11-12: long source links and grid boxes must wrap inside a phone screen (blind spot page ran off the right edge). */.eco-grid>*,.eco-box{min-width:0;}.eco-box p,.bs-src,.bs-src em{overflow-wrap:anywhere;word-break:break-word;}</style>
 <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<style id="ss-constellation-heading">/* Raquel 2027-01-01: the constellation box covered the N in CONSTELLATION on narrower windows. */.constellation .const-text h2{white-space:nowrap;}@media(min-width:761px) and (max-width:899px){.constellation .const-text h2{font-size:4.1vw !important;}}</style>
+<style id="ss-constellation-room">/* Raquel 2027-01-01: the labels ran up against the edge of the glass box. The box is wider on both sides and keeps a clear margin around the animation. */#cstage-outer{padding-left:18px !important;padding-right:18px !important;}@media(min-width:761px){.constellation .const-text{margin-left:-16px;}.constellation .const-box{margin-left:-16px;margin-right:-10px;}}@media(max-width:760px){#cstage-outer{padding-left:8px !important;padding-right:8px !important;}}</style>
 <style id="ss-ecosystem-layout">/* Raquel 2027-01-01: Proof Points sit under the Content Ecosystem heading with three stacked glass boxes, so Stories to Document can run as long as it needs and never meets them. The boxes are in the page flow. Never pin them to the bottom again. */
 .content-ecosystem { grid-template-rows:auto 1fr; row-gap:0; }
 .content-ecosystem > .eco-grid { grid-column:2; grid-row:1 / span 2; align-content:start; }
@@ -367,7 +369,9 @@ img { display:block; width:100%; height:100%; object-fit:cover; }
 <div class="card glass">
 <div class="card-label">Signal Strength</div>
 <div class="strength-num">{{SCORE}} / 10</div>
-<div class="strength-track"><div class="strength-fill"></div></div>
+<div class="strength-track" hidden><div class="strength-fill"></div></div>
+<script>/* The bar always matches the score above it. If the score can't be read, the bar stays hidden. Raquel 2027-01-01. */
+(function(){var t=document.currentScript.previousElementSibling,n=t.previousElementSibling,m=/^\s*(\d+(?:\.\d+)?)\s*\/\s*10\s*$/.exec(n.textContent),s=m?parseFloat(m[1]):NaN;if(s>=0&&s<=10){t.firstElementChild.style.width=(s*10)+'%';t.hidden=false;}})();</script>
 <p class="small" style="margin-bottom:10px;"><strong>What raises it:</strong> {{ONE SENTENCE ON WHAT DRIVES THE SCORE UP}}</p>
 <p class="small"><strong>What holds it down:</strong> {{ONE SENTENCE ON WHAT HOLDS THE SCORE DOWN}}</p>
 </div>
@@ -1308,7 +1312,8 @@ img { display:block; width:100%; height:100%; object-fit:cover; }
     const stage = document.getElementById('cstage');
     const shrink = document.getElementById('cstage-shrink');
     if (!outer || !stage || !shrink) return;
-    const available = outer.clientWidth;
+    const pad = getComputedStyle(outer);
+    const available = outer.clientWidth - parseFloat(pad.paddingLeft) - parseFloat(pad.paddingRight); // leave the box's inner margin clear so labels never touch its edge
     const scale = Math.min(1, available / 700);
     stage.style.transform = 'scale(' + scale + ')';
     stage.style.transformOrigin = 'top left';
